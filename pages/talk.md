@@ -56,7 +56,7 @@ Click on the title for a link to the slides of the talk
       </div>
 
       <div class="talk-title">
-        Talk: <a href="link">Presentation title</a>
+        Talk: <a href="https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing"> Progenitor models of supernovae interacting with their binary companions </a>
       </div>
     </div>
   </div>
