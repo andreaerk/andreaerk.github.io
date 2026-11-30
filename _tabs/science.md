@@ -4,6 +4,11 @@ icon: fas fa-archive
 order: 3
 ---
 
+<style>
+  body { background: linear-gradient(#1d2b53, #7e2553) fixed; }
+  #main-wrapper, main { --main-bg: transparent; }
+</style>
+
 # My science interests  
 In this page you can find my science and research activities! 
 
