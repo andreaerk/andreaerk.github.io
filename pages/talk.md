@@ -49,10 +49,8 @@ Click on the title for a link to the slides of the talk
 | 11-13/03 | Stable Mass Transfer in Binaries: <br> from onset to remnants | Flatiron Institute - Simons Fundation, <br> New York City, USA  |_ Interacting supernovae from massive mass-transferring binaries_ <br> ([Recording](https://www.youtube.com/watch?v=K3vBGZznrLc&t=709s))
 
 
-
-
 **IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations"**  
-<small> 18-22/05/2026 <br> Hotel Kakola/Baltic Sea Cruise, Turku, Finland <\small>  
+: <small>18-22/05/2026 <br> Hotel Kakola/Baltic Sea Cruise, Turku, Finland </small>  
 _Progenitor models of supernovae interacting with their binary companions_  ([Slides](https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing))  
     
 ## Colloquia and Seminars 
