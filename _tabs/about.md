@@ -6,7 +6,7 @@ order: 4
 
 Here you can find a summary of my work experience, education and awards.
 
-# Current Position(s)
+## Current Position(s)
 * **Postdoctoral Researcher**  
 Universiteit Gent (UGent), Ghent, Belgium  
 Since Nov. 2026
@@ -39,7 +39,7 @@ Grade: 110 cum laude
 * **Excellence program in Astronomy and Astrophysics (2021)**   
 awarded by Università degli Studi di Roma "La Sapienza"  
 to the top 10% of students in the Master's course in Astronomy and Astrophysics  
-* **Collaboration Scholarship (2019, 2020, 2021)**
+* **Collaboration Scholarship (2019, 2020, 2021)**  
 awarded by the Physics Department at Università degli Studi di Roma "La Sapienza"   
 to the 10% of students in the Bachelor's course in Physics.   
 I worked as laboratory assistant and library assistant.
