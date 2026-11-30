@@ -42,7 +42,7 @@ permalink: /publication_list/
   
 ## PhD Dissertation 
 * _The stellar binary progenitors of interacting supernovae_  
- Published in the [_Universitäts-und Landesbibliothek Bonn_](https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14571)
+ Published in the [_Universitäts-und Landesbibliothek Bonn_](https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14571)  
 Year: 2026  
 Supervisor: Prof. Dr. Norbert Langer  
 
@@ -62,7 +62,7 @@ Supervisor: Prof. Dr. Norbert Langer
   
 * _A comprehensive grid of massive binary evolution models for the Galaxy: Surface properties of post-mass-transfer stars_  
  H. Jin, N. Langer, **AE**, S. de Mink (2026)  
-  Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202558177) [arxiv](https://doi.org/10.48550/arXiv.2510.19965))  
+  Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202558177) ([arxiv](https://doi.org/10.48550/arXiv.2510.19965))  
   
 * _A sequence of Type Ib, IIb, II-L, and II-P supernovae from binary-star progenitors with varying initial separations_  
  L. Dessart, C. P. Gutierrez, **AE**, H. Jin, N. Langer (2024)  
