@@ -81,7 +81,7 @@ Click on the title for a link to the slides of the talk
       </div>
 
       <div class="talk-title">
-        Talk: <a href="another-link">Another presentation</a>
+        Talk: <a> Another presentation</a>
       </div>
     </div>
   </div>
