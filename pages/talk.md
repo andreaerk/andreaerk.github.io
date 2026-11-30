@@ -34,11 +34,11 @@ _Binary evolution and the diversity of core-collapse supernovae_  ([Slides](http
 
 Click on the title for a link to the slides of the talk
 
-| Conferece                      | Where          | When | Title  
-| :--------------------------- | :--------------- | ------: |  
-| IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations"            | Hotel Kakola/Baltic Sea Cruise, Turku, Finland     | 18-22/05/2026   | [_Progenitor models of supernovae interacting with their binary companions_](https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing)  
-| GECO-LAM: Extragalactic Transient Universe               | Aix-Marseille Université, Marseille, France    | 6-10/07/2026 | [Post-explosion binary interaction in supernovae: population models inspired by SN2022jli](https://docs.google.com/presentation/d/1fhjz3325iWue8kSDksgsCa03cVaG6eH31as7_qexQHA/edit?usp=sharing) ([Recording](https://www.youtube.com/watch?v=aevrftB90G4&t=3786s&pp=ygUPYW5kcmVhIGVyY29saW5v0gcJCaMLAYcqIYzv))  
-| Stellar Populations and their Explosions: Bridging the Gap | Ringberg Castle, Kreuth, Germany | 10-14/11/2025 | The demographics of core-collapse supernovae from models of single and binary stars
+| Where          | Conference                      | When   | Title  
+| :--------------------------- | :--------------- | :------ |  ------:
+| 18-22/05/2026  | IAU Symposium 406 <br>  "Future landscape of astrophysical transients: <br>  novel approaches in theory and observations"            | Hotel Kakola/Baltic Sea Cruise, <br> Turku, Finland     | [_Progenitor models of supernovae interacting <br>  with their binary companions_](https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing)  
+| 06-10/07/2026 |  GECO-LAM: Extragalactic Transient Universe               | Aix-Marseille Université, Marseille, France    |[Post-explosion binary interaction in supernovae: population models inspired by SN2022jli](https://docs.google.com/presentation/d/1fhjz3325iWue8kSDksgsCa03cVaG6eH31as7_qexQHA/edit?usp=sharing) ([Recording](https://www.youtube.com/watch?v=aevrftB90G4&t=3786s&pp=ygUPYW5kcmVhIGVyY29saW5v0gcJCaMLAYcqIYzv))  
+| 10-14/11/2025 | Stellar Populations and their Explosions: Bridging the Gap | Ringberg Castle, Kreuth, Germany |  The demographics of core-collapse supernovae from models of single and binary stars
 
 
 
