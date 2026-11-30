@@ -33,60 +33,6 @@ _Binary evolution and the diversity of core-collapse supernovae_  ([Slides](http
 ## Contributed Talks
 
 Click on the title for a link to the slides of the talk
-<div class="talk-list">
-
-  <div class="talk-entry">
-    <div class="talk-date">
-      18–22
-      <span>MAY 2026</span>
-    </div>
-
-    <div class="talk-content">
-      <div class="talk-conference">
-        IAU Symposium 406
-      </div>
-
-      <div class="talk-location">
-        Hotel Kakola / Baltic Sea Cruise, Turku, Finland
-      </div>
-
-      <div class="talk-description">
-        Future landscape of astrophysical transients:
-        novel approaches in theory and observations
-      </div>
-
-      <div class="talk-title">
-        Talk: <a href="https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing"> Progenitor models of supernovae interacting with their binary companions </a>
-      </div>
-    </div>
-  </div>
-
-  <div class="talk-entry">
-    <div class="talk-date">
-      10–12
-      <span>JUN 2026</span>
-    </div>
-
-    <div class="talk-content">
-      <div class="talk-conference">
-        Another Conference
-      </div>
-
-      <div class="talk-location">
-        Paris, France
-      </div>
-
-      <div class="talk-description">
-        Conference description
-      </div>
-
-      <div class="talk-title">
-        Talk:  Another presentation  
-      </div>
-    </div>
-  </div>
-
-</div>
 
 | When          | Conference                      | Where   | Title  
 | :--------------------------- | :--------------- | :------ |  ------:
@@ -105,9 +51,8 @@ Click on the title for a link to the slides of the talk
 
 
 
-IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations"  
-: Hotel Kakola, Turku (Finland) + Baltics Sea Cruise  
-May 18 - 22 2026  
+**IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations"**  
+<small> 18-22/05/2026 <br> Hotel Kakola/Baltic Sea Cruise, Turku, Finland <\small>  
 _Progenitor models of supernovae interacting with their binary companions_  ([Slides](https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing))  
     
 ## Colloquia and Seminars 
