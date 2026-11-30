@@ -42,7 +42,7 @@ Grade: 110 cum laude
 awarded by Università degli Studi di Roma "La Sapienza"  
 to the top 10% of students in the Master's course in Astronomy and Astrophysics
 
-* **Collaboration Scholarship (2019, 2020, 2021)**  
+* **3 Collaboration Scholarships (2019, 2020, 2021)**  
 awarded by the Physics Department at Università degli Studi di Roma "La Sapienza"   
 to the 10% of students in the Bachelor's course in Physics.   
 I worked as laboratory assistant (2020) and library assistant (2019, 2021).
