@@ -34,6 +34,21 @@ _Binary evolution and the diversity of core-collapse supernovae_  ([Slides](http
 
 Click on the title for a link to the slides of the talk
 
+<div class="talk-entry">
+  <div class="talk-date">
+    18–22 May 2026
+  </div>
+  <div class="talk-content">
+    <strong>IAU Symposium 406</strong>
+    <span class="talk-location">Turku, Finland</span>
+    <p class="talk-description">
+      Future landscape of astrophysical transients:
+      novel approaches in theory and observations
+    </p>
+    <a href="https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing">Progenitor models of supernovae interacting with their binary companions</a>
+  </div>
+</div>
+
 | When          | Conference                      | Where   | Title  
 | :--------------------------- | :--------------- | :------ |  ------:
 | 2026  | |       |  
