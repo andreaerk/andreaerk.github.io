@@ -4,6 +4,25 @@ title: "Publication list"
 permalink: /publication_list/
 ---
 
+<style>
+  body {
+    background: url('{{ "/media/image_b.jpg" | relative_url }}') center / cover fixed no-repeat;
+  }
+  #main-wrapper {
+    background: transparent;
+  }
+  /* semi-transparent panel so the text stays readable */
+  #main-wrapper main {
+    background: rgba(20, 20, 20, 0.85);
+    border-radius: 12px;
+    padding: 1.5rem;
+  }
+  html[data-mode='dark'] #main-wrapper main {
+    background: rgba(20, 20, 30, 0.85);
+  }
+</style>
+
+
 # First-authored peer reviewed articles
 * _Neutron star-companion interaction in core collapse supernovae. Population synthesis based on detailed binary evolution models_  
 **AE**, N. Langer, A. Gal-Yam, et al. (2026)  
