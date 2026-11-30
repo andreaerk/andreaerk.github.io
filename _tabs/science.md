@@ -13,7 +13,7 @@ order: 3
   }
   /* semi-transparent panel so the text stays readable */
   #main-wrapper main {
-    background: rgba(20, 20, 20, 0.5);
+    background: rgba(20, 20, 20, 0.85);
     border-radius: 12px;
     padding: 1.5rem;
   }
