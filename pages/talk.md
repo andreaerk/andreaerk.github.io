@@ -14,7 +14,7 @@ _Binary evolution and the diversity of core-collapse supernovae_  ([Slides](http
 ## Contributed Talks
 
 * **IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations"**  
-Hotel Kakola, Turku (Finland) + Baltics Sea Cruise 
+Hotel Kakola, Turku (Finland) + Baltics Sea Cruise  
 May 18 - 22 2026  
 _Progenitor models of supernovae interacting with their binary companions_  ([Slides](https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing))  
     
@@ -22,18 +22,18 @@ _Progenitor models of supernovae interacting with their binary companions_  ([Sl
 
 * **DESY AP Seminar**   
   DESY Zeuthen  
-  27 November 2026
+  27 November 2026  
   _From interacting stars, to interacting supernovae_  ([Slides](https://docs.google.com/presentation/d/1fvrmElzsP9ZM2zGm4OwlkmEYD-DxMNPL8O6xSHIiFJc/edit?usp=sharing))  
 
 * **Promotionskolloquium (PhD Defense)**   
-  Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany
-  17 September 2026
+  Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  
+  17 September 2026  
   _The stellar binary progenitors of interacting supernovae_  ([Slides](https://docs.google.com/presentation/d/1V5AWgHeEYylGd5UpLBSxH_YL__6J8IgyQlvMQGG3A4Y/edit?usp=sharing))  
 
 
 ## Research Stays 
-* DESY Zeuthen
+* DESY Zeuthen  
   Zeuthen, Germany  
-  23-27 November 2026
-  Invited by Dr. Sylvia Zhu
+  23-27 November 2026  
+  Invited by Dr. Sylvia Zhu  
     
