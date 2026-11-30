@@ -4,6 +4,25 @@ title: "Conferences, Visits, and Talks"
 permalink: /talks/
 ---
 
+<style>
+  body {
+    background: url('{{ "/media/image_b.jpg" | relative_url }}') center / cover fixed no-repeat;
+  }
+  #main-wrapper {
+    background: transparent;
+  }
+  /* semi-transparent panel so the text stays readable */
+  #main-wrapper main {
+    background: rgba(20, 20, 20, 0.85);
+    border-radius: 12px;
+    padding: 1.5rem;
+  }
+  html[data-mode='dark'] #main-wrapper main {
+    background: rgba(20, 20, 30, 0.85);
+  }
+</style>
+
+
 ## Invited Talks
 
 * **European Astronomical Society Meeting 2026**  
