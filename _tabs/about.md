@@ -26,10 +26,12 @@ Oct. 2021 - Oct. 2026
 Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  
 Oct. 2021 - Sep. 2026  
 Grade: 0.0 (Summa cum laude)
+
 * **Master's Degree in Astronomy and Astrophysics**  
 Università degli Studi di Roma "La Sapienza", Rome, Italy  
 Oct. 2019 - Sep. 2021  
 Grade: 110 cum laude
+
 * **Bachelor's Degree in Physics**  
 Università degli Studi di Roma "La Sapienza", Rome, Italy  
 Sep. 2016 - Oct. 2019  
@@ -38,8 +40,9 @@ Grade: 110 cum laude
 ## Awards 
 * **Excellence program in Astronomy and Astrophysics (2021)**   
 awarded by Università degli Studi di Roma "La Sapienza"  
-to the top 10% of students in the Master's course in Astronomy and Astrophysics  
+to the top 10% of students in the Master's course in Astronomy and Astrophysics
+
 * **Collaboration Scholarship (2019, 2020, 2021)**  
 awarded by the Physics Department at Università degli Studi di Roma "La Sapienza"   
 to the 10% of students in the Bachelor's course in Physics.   
-I worked as laboratory assistant and library assistant.
+I worked as laboratory assistant (2020) and library assistant (2019, 2021).
