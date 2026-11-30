@@ -33,20 +33,59 @@ _Binary evolution and the diversity of core-collapse supernovae_  ([Slides](http
 ## Contributed Talks
 
 Click on the title for a link to the slides of the talk
+<div class="talk-list">
 
-<div class="talk-entry">
-  <div class="talk-date">
-    18–22 May 2026
+  <div class="talk-entry">
+    <div class="talk-date">
+      18–22
+      <span>MAY 2026</span>
+    </div>
+
+    <div class="talk-content">
+      <div class="talk-conference">
+        IAU Symposium 406
+      </div>
+
+      <div class="talk-location">
+        Hotel Kakola / Baltic Sea Cruise, Turku, Finland
+      </div>
+
+      <div class="talk-description">
+        Future landscape of astrophysical transients:
+        novel approaches in theory and observations
+      </div>
+
+      <div class="talk-title">
+        Talk: <a href="link">Presentation title</a>
+      </div>
+    </div>
   </div>
-  <div class="talk-content">
-    <strong>IAU Symposium 406</strong>
-    <span class="talk-location">Turku, Finland</span>
-    <p class="talk-description">
-      Future landscape of astrophysical transients:
-      novel approaches in theory and observations
-    </p>
-    <a href="https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing">Progenitor models of supernovae interacting with their binary companions</a>
+
+  <div class="talk-entry">
+    <div class="talk-date">
+      10–12
+      <span>JUN 2026</span>
+    </div>
+
+    <div class="talk-content">
+      <div class="talk-conference">
+        Another Conference
+      </div>
+
+      <div class="talk-location">
+        Paris, France
+      </div>
+
+      <div class="talk-description">
+        Conference description
+      </div>
+
+      <div class="talk-title">
+        Talk: <a href="another-link">Another presentation</a>
+      </div>
+    </div>
   </div>
+
 </div>
 
 | When          | Conference                      | Where   | Title  
