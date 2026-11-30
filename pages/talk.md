@@ -36,8 +36,8 @@ Click on the title for a link to the slides of the talk
 
 | Conferece                      | Where          | When | Title
 | :--------------------------- | :--------------- | ------: |
-| IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations"            | Hotel Kakola/Baltic Sea Cruise, Turku, Finland     | 18-22/05/2026   | [_Progenitor models of supernovae interacting with their binary companions_](https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing)
-| GECO-LAM: Extragalactic Transient Universe               | Aix-Marseille Université, Marseille, France    | 6-10/07/2026 | [Post-explosion binary interaction in supernovae: population models inspired by SN2022jli](https://docs.google.com/presentation/d/1fhjz3325iWue8kSDksgsCa03cVaG6eH31as7_qexQHA/edit?usp=sharing) ([Recording](https://www.youtube.com/watch?v=aevrftB90G4&t=3786s&pp=ygUPYW5kcmVhIGVyY29saW5v0gcJCaMLAYcqIYzv))
+| IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations"            | Hotel Kakola/Baltic Sea Cruise, Turku, Finland     | 18-22/05/2026   | [_Progenitor models of supernovae interacting with their binary companions_](https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing)  
+| GECO-LAM: Extragalactic Transient Universe               | Aix-Marseille Université, Marseille, France    | 6-10/07/2026 | [Post-explosion binary interaction in supernovae: population models inspired by SN2022jli](https://docs.google.com/presentation/d/1fhjz3325iWue8kSDksgsCa03cVaG6eH31as7_qexQHA/edit?usp=sharing) ([Recording](https://www.youtube.com/watch?v=aevrftB90G4&t=3786s&pp=ygUPYW5kcmVhIGVyY29saW5v0gcJCaMLAYcqIYzv))  
 | Stellar Populations and their Explosions: Bridging the Gap | Ringberg Castle, Kreuth, Germany | 10-14/11/2025 | The demographics of core-collapse supernovae from models of single and binary stars
 
 
