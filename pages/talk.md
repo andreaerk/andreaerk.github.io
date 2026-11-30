@@ -27,8 +27,8 @@ permalink: /talks/
 
 European Astronomical Society Meeting 2026**  
 : EHT Lausanne (Switzerland)  
-: June 29 - July 3 2026  
-: _Binary evolution and the diversity of core-collapse supernovae_  ([Slides](https://docs.google.com/presentation/d/18OZvQ7Nhu6HHFKRfNW5pobRzc-3NWOos/edit?usp=sharing&ouid=107498136612027042905&rtpof=true&sd=true))  
+June 29 - July 3 2026  
+_Binary evolution and the diversity of core-collapse supernovae_  ([Slides](https://docs.google.com/presentation/d/18OZvQ7Nhu6HHFKRfNW5pobRzc-3NWOos/edit?usp=sharing&ouid=107498136612027042905&rtpof=true&sd=true))  
 
 ## Contributed Talks
 
