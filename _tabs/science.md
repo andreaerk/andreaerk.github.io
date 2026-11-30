@@ -5,8 +5,21 @@ order: 3
 ---
 
 <style>
-  body { background: linear-gradient(#1d2b53, #7e2553) fixed; }
-  #main-wrapper, main { --main-bg: transparent; }
+  body {
+    background: url('{{ "/media/image_b.jpg" | relative_url }}') center / cover fixed no-repeat;
+  }
+  #main-wrapper {
+    background: transparent;
+  }
+  /* semi-transparent panel so the text stays readable */
+  #main-wrapper main {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+    padding: 1.5rem;
+  }
+  html[data-mode='dark'] #main-wrapper main {
+    background: rgba(20, 20, 30, 0.85);
+  }
 </style>
 
 # My science interests  
