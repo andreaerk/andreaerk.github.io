@@ -1,7 +1,7 @@
 ---
 layout: page
 icon: fas fa-archive
-order: 4
+order: 2
 ---
 
 Here you can find a summary of my work experience, education and awards.
