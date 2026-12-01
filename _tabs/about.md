@@ -1,6 +1,6 @@
 ---
 layout: page
-icon: fas fa-archive
+icon: fas fa-solid fa-circle-info
 order: 1
 ---
 
