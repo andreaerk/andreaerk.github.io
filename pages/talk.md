@@ -48,10 +48,16 @@ Click on the title for a link to the slides of the talk
 | 15-19/07 | LIAC41: <br> The eventful life of massive star multiples | Université de Liège, <br> Lìege, Belgium  | _Interacting supernovae from wide massive binary systems_
 | 11-13/03 | Stable Mass Transfer in Binaries: <br> from onset to remnants | Flatiron Institute - Simons Fundation, <br> New York City, USA  |_ Interacting supernovae from massive mass-transferring binaries_ <br> ([Recording](https://www.youtube.com/watch?v=K3vBGZznrLc&t=709s))
 
+* **GECO-LAM: Extragalactic Transient Universe**  
+: <small>06-10/07/2026 -- Aix-Marseille Université, Marseille, France </small>  
+_Progenitor models of supernovae interacting  with their binary companions: population models inspired by SN2022jli_
+([Slides](https://docs.google.com/presentation/d/1fhjz3325iWue8kSDksgsCa03cVaG6eH31as7_qexQHA/edit?usp=sharing))  ([Recording](https://www.youtube.com/watch?v=aevrftB90G4&t=3786s&pp=ygUPYW5kcmVhIGVyY29saW5v0gcJCaMLAYcqIYzv))
 
-**IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations"**  
-: <small>18-22/05/2026 <br> Hotel Kakola/Baltic Sea Cruise, Turku, Finland </small>  
-_Progenitor models of supernovae interacting with their binary companions_  ([Slides](https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing))  
+* **IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations"**  
+: <small>18-22/05/2026 -- Hotel Kakola/Baltic Sea Cruise, Turku, Finland </small>  
+_Progenitor models of supernovae interacting with their binary companions_  
+([Slides](https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing))  
+
     
 ## Colloquia and Seminars 
 
