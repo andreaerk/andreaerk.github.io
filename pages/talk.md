@@ -22,6 +22,8 @@ permalink: /talks/
   }
 </style>
 
+<small> (**Background image**: Artist impression of SN2022jli. **Credit**: ESO/L. Calçada) </small>
+
 # Conferences 
 
 ## Invited Talks
