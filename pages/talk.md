@@ -32,25 +32,9 @@ _Binary evolution and the diversity of core-collapse supernovae_  ([Slides](http
 
 ## Contributed Talks
 
-Click on the title for a link to the slides of the talk
-
-| When          | Conference                      | Where   | Title  
-| :--------------------------- | :--------------- | :------ |  ------:
-| 2026  | |       |  
-| 18-22/05  | IAU Symposium 406 <br>  "Future landscape of astrophysical transients: <br>  novel approaches in theory and observations"            | Hotel Kakola/Baltic Sea Cruise, <br> Turku, Finland     | [_Progenitor models of supernovae <br> interacting  with their binary companions_](https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing)  
-| 06-10/07 |  GECO-LAM: Extragalactic Transient Universe               | Aix-Marseille Université, <br> Marseille, France    |[Post-explosion binary interaction in supernovae:  <br> population models inspired by SN2022jli](https://docs.google.com/presentation/d/1fhjz3325iWue8kSDksgsCa03cVaG6eH31as7_qexQHA/edit?usp=sharing)  <br> ([Recording](https://www.youtube.com/watch?v=aevrftB90G4&t=3786s&pp=ygUPYW5kcmVhIGVyY29saW5v0gcJCaMLAYcqIYzv))  
-| 2025  | |       |  
-| 10-14/11 | Stellar Populations and their Explosions:  <br> Bridging the Gap | Ringberg Castle,  <br> Kreuth, Germany |  The demographics of core-collapse supernovae  <br> from models of single and binary stars
-| 2024  | |       |  
-| 16-18/09 | VLT-FLAMES Tarantula Survey <br> Meeting 2024 | European Space Astronomy Centre (ESAC), <br> Madrid, Spain |  **Flash talk**: _Interacting supernovae <br> from massive mass-transferring binaries_
-| 09-13/09 | Annual meeting of the <br> Astronomische Gesellschaft (AG) 2024 | Universität zu Köln, <br> Cologne, Germany |  _Interacting supernovae from wide massive binaries_
-| 22-26/07 | From discovery to a population: <br>  benchmarking stripped stars and companions | Lorentz Center - Universiteit Leiden, <br> Leiden, Netherlands  | **Flash talk**: _Interacting H-free supernovae from binary-stripped stars_
-| 15-19/07 | LIAC41: <br> The eventful life of massive star multiples | Université de Liège, <br> Lìege, Belgium  | _Interacting supernovae from wide massive binary systems_
-| 11-13/03 | Stable Mass Transfer in Binaries: <br> from onset to remnants | Flatiron Institute - Simons Fundation, <br> New York City, USA  |_ Interacting supernovae from massive mass-transferring binaries_ <br> ([Recording](https://www.youtube.com/watch?v=K3vBGZznrLc&t=709s))
-
 * **GECO-LAM: Extragalactic Transient Universe**  
 : <small>06-10/07/2026 -- Aix-Marseille Université, Marseille, France </small>  
-_Progenitor models of supernovae interacting  with their binary companions: population models inspired by SN2022jli_
+_Progenitor models of supernovae interacting  with their binary companions: population models inspired by SN2022jli_  
 ([Slides](https://docs.google.com/presentation/d/1fhjz3325iWue8kSDksgsCa03cVaG6eH31as7_qexQHA/edit?usp=sharing))  ([Recording](https://www.youtube.com/watch?v=aevrftB90G4&t=3786s&pp=ygUPYW5kcmVhIGVyY29saW5v0gcJCaMLAYcqIYzv))
 
 * **IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations"**  
@@ -58,6 +42,42 @@ _Progenitor models of supernovae interacting  with their binary companions: popu
 _Progenitor models of supernovae interacting with their binary companions_  
 ([Slides](https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing))  
 
+* **Stellar Populations and their Explosions: Bridging the Gap**  
+: <small>10-14/11/2025 --  Ringberg Castle, Kreuth, Germany </small>  
+_The demographics of core-collapse supernovae from models of single and binary stars_  
+
+* **Annual meeting of the Astronomische Gesellschaft (AG) 2024**  
+: <small>09-13/09/2024 --  Universität zu Köln, Cologne, Germany </small>  
+_Interacting supernovae from wide massive binaries_  
+
+* **From discovery to a population: benchmarking stripped stars and companions**  
+: <small> Online participant -- 22-26/07/2024 --  Lorentz Center - Universiteit Leiden, Leiden, Netherlands </small>  
+Flash talk -- _Interacting H-free supernovae from binary-stripped stars_  
+
+* **LIAC41: The eventful life of massive star multiples**  
+: <small> Online participant -- 15-19/07/2024 -- Université de Liège, Lìege, Belgium</small>  
+_Interacting supernovae from wide massive binary systems_  
+
+* **Stable Mass Transfer in Binaries: from onset to remnants**  
+: <small> Online participant -- 11-13/03/2024 -- Flatiron Institute - Simons Fundation, New York City, USA</small>  
+_Interacting supernovae from massive mass-transferring binaries_   
+([Recording](https://www.youtube.com/watch?v=K3vBGZznrLc&t=709s))
+
+
+
+## Collaboration meetings 
+
+* **BLOeM Meeting 2026**  
+: <small>05-07/10/2026 -- Haus der Astronomie, Max-Planck Institut für Astronomie, Heidelberg, Germany </small>
+Flash slides contribution
+
+* **VLT-FLAMES Tarantula Survey Meeting 2024**  
+: <small>16-18/09/2024 -- European Space Astronomy Centre (ESAC), Madrid, Spain </small>  
+Flash slides contribution
+
+* **VLT-FLAMES Tarantula Survey Meeting 2023**  
+: <small>27-29/03/2023 -- Max Planck Institut für Astrophysik, Garching bei München, Germany </small>  
+'_just chillin_'
     
 ## Colloquia and Seminars 
 
