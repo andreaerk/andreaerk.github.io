@@ -29,16 +29,16 @@ permalink: /publication_list/
 * **Neutron star-companion interaction in core collapse supernovae.** 
 <small>**Population synthesis based on detailed binary evolution models**</small>   
 : **AE**, N. Langer, A. Gal-Yam, et al. (2026)  
-<small>[_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202661032) ([arxiv](https://doi.org/10.48550/arXiv.2605.21062))</small>  
+<small> In press in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202661032) ([arxiv](https://doi.org/10.48550/arXiv.2605.21062))</small>  
   
 * **The demographics of core-collapse supernovae**
-  <small>***The role of binary evolution and interaction with the circumstellar medium**</small>   
+  <small>**The role of binary evolution and interaction with the circumstellar medium**</small>   
 : **AE**, H. Jin, N. Langer, et al. (2026)  
- <small>[_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557572) ([arxiv](https://doi.org/10.48550/arXiv.2510.04872))   </small>
+ <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557572) ([arxiv](https://doi.org/10.48550/arXiv.2510.04872))   </small>
   
 * **Mass-transferring binary stars as progenitors of interacting hydrogen-free supernovae**  
 : **AE**, H. Jin, N. Langer, L. Dessart (2025)  
- <small>[_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202453426) ([arxiv](https://doi.org/10.48550/arXiv.2412.09893)) </small>  
+ <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202453426) ([arxiv](https://doi.org/10.48550/arXiv.2412.09893)) </small>  
   
 * **Interacting supernovae from wide massive binary systems**  
 : **AE**, H. Jin, N. Langer, L. Dessart (2024)  
@@ -47,26 +47,28 @@ permalink: /publication_list/
 ## PhD Dissertation 
 * **The stellar binary progenitors of interacting supernovae**  
 : Supervisor: Prof. Dr. Norbert Langer    
-Awarded by _Rheinische Friedrich-Wilhelms-Universität Bonn_  on 17.09.2026
-<small>Available on [_Universitäts-und Landesbibliothek Bonn_](https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14571) </small> 
+Awarded by _Rheinische Friedrich-Wilhelms-Universität Bonn_
+on 17.09.2026
+<small>Published in [_Universitäts-und Landesbibliothek Bonn_](https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14571) </small> 
 
 ## Conference proceedings 
 * **Progenitor models of supernovae interacting with their binary companions**  
-  **AE** (2026)  
-  Submitted to the _Proceedings of IAU Symposium 406: Future landscape of astrophysical transients_ ([arxiv](https://doi.org/10.48550/arXiv.2607.25837))  
+  : **AE** (2026)  
+<small>Submitted to the _Proceedings of IAU Symposium 406: Future landscape of astrophysical transients_ ([arxiv](https://doi.org/10.48550/arXiv.2607.25837))</small> 
   
 * **Interacting supernovae from wide mass-transferring binaries**  
-  **AE** (2024)  
- Published in Bulletin de la Société Royale des Sciences de Liège: [_Proceedings of the 41st Liège International Astrophysical Colloquium: The eventful life of massive star multiples_](https://doi.org/10.25518/0037-9565.12312) ([arxiv](https://doi.org/10.48550/arXiv.2410.16742))  
+ : **AE** (2024)  
+<small>Published in Bulletin de la Société Royale des Sciences de Liège: [_Proceedings of the 41st Liège International Astrophysical Colloquium: The eventful life of massive star multiples_](https://doi.org/10.25518/0037-9565.12312) ([arxiv](https://doi.org/10.48550/arXiv.2410.16742))</small>
   
 # Co-authored works (major contribution) 
-* _Hidden massive eclipsing binaries in red supergiant systems: The hierarchical triple system KQ Puppis and other candidates_  
- D. Jadlovský, L. Molnár, **AE**, et al. (2026)  
-  Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557474) ([arxiv](https://doi.org/10.48550/arXiv.2509.25168))
+* **Hidden massive eclipsing binaries in red supergiant systems**  
+<small>**The hierarchical triple system KQ Puppis and other candidates**</small>  
+: D. Jadlovský, L. Molnár, **AE**, et al. (2026)  
+ <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557474) ([arxiv](https://doi.org/10.48550/arXiv.2509.25168))
   
-* _A comprehensive grid of massive binary evolution models for the Galaxy: Surface properties of post-mass-transfer stars_  
- H. Jin, N. Langer, **AE**, S. de Mink (2026)  
-  Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202558177) ([arxiv](https://doi.org/10.48550/arXiv.2510.19965))  
+* **A comprehensive grid of massive binary evolution models for the Galaxy: Surface properties of post-mass-transfer stars**  
+: H. Jin, N. Langer, **AE**, S. de Mink (2026)  
+<small> Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202558177) ([arxiv](https://doi.org/10.48550/arXiv.2510.19965))</small>
   
 * _A sequence of Type Ib, IIb, II-L, and II-P supernovae from binary-star progenitors with varying initial separations_  
  L. Dessart, C. P. Gutierrez, **AE**, H. Jin, N. Langer (2024)  
