@@ -26,34 +26,36 @@ permalink: /publication_list/
 
 
 # First-authored peer reviewed articles
-* <u>_Neutron star-companion interaction in core collapse supernovae. Population synthesis based on detailed binary evolution models_ </u>   
+* **Neutron star-companion interaction in core collapse supernovae.** 
+<small>**Population synthesis based on detailed binary evolution models**</small>   
 : **AE**, N. Langer, A. Gal-Yam, et al. (2026)  
- In press in _Astronomy & Astrophysics_ ([arxiv](https://doi.org/10.48550/arXiv.2605.21062))  
+<small>[_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202661032) ([arxiv](https://doi.org/10.48550/arXiv.2605.21062))</small>  
   
-* _The demographics of core-collapse supernovae: The role of binary evolution and interaction with the circumstellar medium_  
-**AE**, H. Jin, N. Langer, et al. (2026)  
-  Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557572) ([arxiv](https://doi.org/10.48550/arXiv.2510.04872))  
+* **The demographics of core-collapse supernovae**
+  <small>***The role of binary evolution and interaction with the circumstellar medium**</small>   
+: **AE**, H. Jin, N. Langer, et al. (2026)  
+ <small>[_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557572) ([arxiv](https://doi.org/10.48550/arXiv.2510.04872))   </small>
   
-* _Mass-transferring binary stars as progenitors of interacting hydrogen-free supernovae_  
+* **Mass-transferring binary stars as progenitors of interacting hydrogen-free supernovae**  
 **AE**, H. Jin, N. Langer, L. Dessart (2025)  
-  Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202453426) ([arxiv](https://doi.org/10.48550/arXiv.2412.09893))  
+ <small>[_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202453426) ([arxiv](https://doi.org/10.48550/arXiv.2412.09893)) </small>  
   
-* _Interacting supernovae from wide massive binary systems_  
+* **Interacting supernovae from wide massive binary systems**  
  **AE**, H. Jin, N. Langer, L. Dessart (2024)  
-  Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202347646) ([arxiv](https://doi.org/10.48550/arXiv.2308.01819))
+<small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202347646) ([arxiv](https://doi.org/10.48550/arXiv.2308.01819))</small>
   
 ## PhD Dissertation 
-* _The stellar binary progenitors of interacting supernovae_  
- Published in the [_Universitäts-und Landesbibliothek Bonn_](https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14571)  
-Year: 2026  
-Supervisor: Prof. Dr. Norbert Langer  
+* **The stellar binary progenitors of interacting supernovae**
+: Supervisor: Prof. Dr. Norbert Langer    
+Awarded by _Rheinische Friedrich-Wilhelms-Universität Bonn_  on 17.09.2026
+<small>Available on [_Universitäts-und Landesbibliothek Bonn_](https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14571) </small> 
 
 ## Conference proceedings 
-* _Progenitor models of supernovae interacting with their binary companions_  
+* **Progenitor models of supernovae interacting with their binary companions**  
   **AE** (2026)  
   Submitted to the _Proceedings of IAU Symposium 406: Future landscape of astrophysical transients_ ([arxiv](https://doi.org/10.48550/arXiv.2607.25837))  
   
-* _Interacting supernovae from wide mass-transferring binaries_  
+* **Interacting supernovae from wide mass-transferring binaries**  
   **AE** (2024)  
  Published in Bulletin de la Société Royale des Sciences de Liège: [_Proceedings of the 41st Liège International Astrophysical Colloquium: The eventful life of massive star multiples_](https://doi.org/10.25518/0037-9565.12312) ([arxiv](https://doi.org/10.48550/arXiv.2410.16742))  
   
