@@ -22,7 +22,7 @@ order: 1
   }
 </style>
 
-Here you can find a summary of my work experience, education and awards.
+Here you can find a summary of my work experience, education, and awards.
 
 ## Current Position(s)
 * **Postdoctoral Researcher**  
