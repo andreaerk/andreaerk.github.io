@@ -4,6 +4,24 @@ icon: fas fa-solid fa-circle-info
 order: 1
 ---
 
+<style>
+  body {
+    background: url('{{ "/media/potm2507b.jpg" | relative_url }}') center / cover fixed no-repeat;
+  }
+  #main-wrapper {
+    background: transparent;
+  }
+  /* semi-transparent panel so the text stays readable */
+  #main-wrapper main {
+    background: rgba(20, 20, 20, 0.85);
+    border-radius: 12px;
+    padding: 1.5rem;
+  }
+  html[data-mode='dark'] #main-wrapper main {
+    background: rgba(20, 20, 30, 0.85);
+  }
+</style>
+
 Here you can find a summary of my work experience, education and awards.
 
 ## Current Position(s)
