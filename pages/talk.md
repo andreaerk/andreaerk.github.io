@@ -26,7 +26,7 @@ permalink: /talks/
 
 ## Invited Talks
 
-* **European Astronomical Society Meeting 2026**
+* **European Astronomical Society Meeting 2026**  
 : <small><small>29/06-03/07/2026 -- SwissTech Convention Center, Lausanne, Switzerland </small></small>  
 _Binary evolution and the diversity of core-collapse supernovae_  ([Slides](https://docs.google.com/presentation/d/18OZvQ7Nhu6HHFKRfNW5pobRzc-3NWOos/edit?usp=sharing&ouid=107498136612027042905&rtpof=true&sd=true))  
 
