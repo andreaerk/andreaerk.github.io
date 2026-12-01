@@ -97,7 +97,7 @@ Flash slides contribution
 
 
 
-# Research Stays 
+# Research Stays & Visits
 
 * **DESY**  
 : <small><small> 23-27/11/2026 - DESY, Zeuthen, Germany</small></small>  
