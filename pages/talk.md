@@ -109,8 +109,8 @@ Invited by Dr. Sylvia Zhu
  _The stellar binary progenitors of interacting supernovae_  
 ([Slides](https://docs.google.com/presentation/d/1V5AWgHeEYylGd5UpLBSxH_YL__6J8IgyQlvMQGG3A4Y/edit?usp=sharing))  
 
-* **Max Planck Institute für Astrophysik** - Supernova Meeting  
-: <small><small> 25/06/2026 - Online</small></small>
+* **Max Planck Institut für Astrophysik** - Supernova Meeting  
+: <small><small> 25/06/2026 - Online</small></small>  
 Invited by Dr. Daniel Kresse  
 _Population models of supernovae showing ongoing binary interaction_  
 
@@ -122,30 +122,25 @@ _Population predictions of interacting core-collapse supernovae from binary syst
 * **Heidelberg Institute for Theoretical Studies** - Joint SP Meeting  
 : <small><small> 19/03/2025 - Heidelberg, Germany</small></small>  
 Invited by Prof. Dr. Fabiann Schneider  
-_Population predictions of interacting supernovae from binary mass transfer and their features._  
-
-* **Heidelberg Institute for Theoretical Studies** - Joint SP Meeting  
-: <small><small> 19/03/2025 - Heidelberg, Germany</small></small>  
-Invited by Prof. Dr. Fabiann Schneider  
-_Population predictions of interacting supernovae from binary mass transfer and their features._  
+_Population predictions of interacting supernovae from binary mass transfer and their features_  
 
 * **PEPPER Meeting**  
 : <small><small> 13/01/2025 - Online meeting</small></small>  
 Invited by Dr. Andrea Chiavassa  
 _Can Red Supergiants in binaries give rise to interacting supernovae?_  
 
-* **Max Planck Institute für Astrophysik** - Supernova Meeting  
-: <small><small> 12/12/2024 - Garching, Germany</small></small>
+* **Max Planck Institut für Astrophysik** - Supernova Meeting  
+: <small><small> 12/12/2024 - Garching, Germany</small></small>  
 Invited by Dr. Géza Csörnyei  
 _The stripped-star progenitors of interacting H-poor supernovae_  
 
 * **European Southern Observatory (ESO)** - Stellar Coffee and Planetary Tea  
-: <small><small> 09/12/2024 - Garching, Germany</small></small>
+: <small><small> 09/12/2024 - Garching, Germany</small></small>  
 Invited by Daniel Jadlovský  
 _The red-supergiant progenitors of interacting supernovae_  
 
-* **Max Planck Institute für Astrophysik** - Stellar Group Meeting  
-: <small><small> 08/11/2024 - Garching, Germany</small></small>
+* **Max Planck Institut für Astrophysik** - Stellar Group Meeting  
+: <small><small> 08/11/2024 - Garching, Germany</small></small>  
 Invited by Prof. Dr. Selma de Mink  
 _The effects of mass transfer on core-collapse supernovae_  
 
