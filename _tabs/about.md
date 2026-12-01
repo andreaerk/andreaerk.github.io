@@ -55,14 +55,14 @@ Grade: 0.0 (Summa cum laude)
 : Università degli Studi di Roma "La Sapienza", Rome, Italy  
 Oct. 2019 - Sep. 2021   
 Thesis Supervisor: Prof. Dr. Oscar Straniero  
-Thesis Title: _On the development of a post processing code for the chemical evolution of stars_  
+Thesis Title: _On the development of a post processing code for the chemical evolution of stars_   
 Grade: 110 cum laude
 
 * **Bachelor's Degree in Physics**  
 : Università degli Studi di Roma "La Sapienza", Rome, Italy  
-Sep. 2016 - Oct. 2019
+Sep. 2016 - Oct. 2019  
 Thesis Supervisor: Prof. Dr. Oscar Straniero  
-Thesis Title: _On the chemical evolution of the envelope of an RGB star_  
+Thesis Title: _On the chemical evolution of the envelope of an RGB star_   
 Grade: 110 cum laude
 
 # Awards 
