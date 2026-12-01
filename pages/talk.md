@@ -96,7 +96,6 @@ Flash slides contribution
 :  **Stockholm University**  
  <small><small> 13/01/2027 - Stockholm, Sweden</small></small>  
 Invited by Dr. Avinash Singh
- _The progenitors of interacting supernovae_  
 
 * **DESY** - AP Seminar  
 : <small><small> 27/11/2026 - DESY, Zeuthen, Germany</small></small>
