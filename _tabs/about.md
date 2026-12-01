@@ -22,6 +22,9 @@ order: 1
   }
 </style>
 
+<small> (**Background image**: Portion of the Hubble eXtreme Deep Field. **Credit**: NASA, ESA, G. Illingworth, D. Magee, and P. Oesch (University of California, Santa Cruz), R. Bouwens (Leiden University), and the HUDF09 Team) </small>  
+
+
 Here you can find a summary of my work experience, education, and awards.
 
 ## Current Position(s)
