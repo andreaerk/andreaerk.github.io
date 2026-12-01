@@ -25,7 +25,9 @@ permalink: /publication_list/
 <small> (**Background image**: Artist impression of SN2022jli. **Credit**: ESO/L. Calçada) </small>
 
 
-# First-authored peer reviewed articles
+# First-authored articles & works
+
+### Peer-reviewed articles
 * **Neutron star-companion interaction in core collapse supernovae.** 
 <small>**Population synthesis based on detailed binary evolution models**</small>   
 : **AE**, N. Langer, A. Gal-Yam, et al. (2026)  
@@ -43,45 +45,41 @@ permalink: /publication_list/
 * **Interacting supernovae from wide massive binary systems**  
 : **AE**, H. Jin, N. Langer, L. Dessart (2024)  
 <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202347646) ([arxiv](https://doi.org/10.48550/arXiv.2308.01819))</small>
-  
-## PhD Dissertation 
+
+### PhD Dissertation 
 * **The stellar binary progenitors of interacting supernovae**   
 : Supervisor: Prof. Dr. Norbert Langer    
 Awarded by _Rheinische Friedrich-Wilhelms-Universität Bonn_  
 on 17.09.2026  
 <small>Published in [_Universitäts-und Landesbibliothek Bonn_](https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14571) </small> 
 
-## Conference proceedings 
-* **Progenitor models of supernovae interacting with their binary companions**  
-  : **AE** (2026)  
-<small>Submitted to the _Proceedings of IAU Symposium 406: Future landscape of astrophysical transients_ ([arxiv](https://doi.org/10.48550/arXiv.2607.25837))</small> 
-  
-* **Interacting supernovae from wide mass-transferring binaries**  
- : **AE** (2024)  
-<small>Published in Bulletin de la Société Royale des Sciences de Liège: [_Proceedings of the 41st Liège International Astrophysical Colloquium: The eventful life of massive star multiples_](https://doi.org/10.25518/0037-9565.12312) ([arxiv](https://doi.org/10.48550/arXiv.2410.16742))</small>
-  
-# Co-authored works (major contribution) 
+### Submitted/non-peer-reviewed articles
+Nothing here... for now!
+
+
+# Co-authored works
+
+### Major contribution
+
 * **Hidden massive eclipsing binaries in red supergiant systems**  
 <small>**The hierarchical triple system KQ Puppis and other candidates**</small>  
 : D. Jadlovský, L. Molnár, **AE**, et al. (2026)  
- <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557474) ([arxiv](https://doi.org/10.48550/arXiv.2509.25168))
+ <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557474) ([arxiv](https://doi.org/10.48550/arXiv.2509.25168))</small>
   
 * **A comprehensive grid of massive binary evolution models for the Galaxy: Surface properties of post-mass-transfer stars**  
 : H. Jin, N. Langer, **AE**, S. de Mink (2026)  
 <small> Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202558177) ([arxiv](https://doi.org/10.48550/arXiv.2510.19965))</small>
   
-* _A sequence of Type Ib, IIb, II-L, and II-P supernovae from binary-star progenitors with varying initial separations_  
- L. Dessart, C. P. Gutierrez, **AE**, H. Jin, N. Langer (2024)  
-  Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202349066) ([arxiv](https://doi.org/10.48550/arXiv.2402.12977))  
+* **A sequence of Type Ib, IIb, II-L, and II-P supernovae from binary-star progenitors with varying initial separations**  
+: L. Dessart, C. P. Gutierrez, <p style="color;#FFFF00;">**AE**</p>, H. Jin, N. Langer (2024)  
+<small>  Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202349066) ([arxiv](https://doi.org/10.48550/arXiv.2402.12977)) </small>
 
-* _Evidence for Evolved Stellar Binary Mergers in Observed B-type Blue Supergiants_  
+**Evidence for Evolved Stellar Binary Mergers in Observed B-type Blue Supergiants**  
 A. Menon, **AE**, M. A. Urbaneja, et al. (2024)  
-  Published in [_The Astrophysical Journal Letters_](https://doi.org/10.3847/2041-8213/ad2074) ([arxiv](https://doi.org/10.48550/arXiv.2311.05581))  
+<small> Published in [_The Astrophysical Journal Letters_](https://doi.org/10.3847/2041-8213/ad2074) ([arxiv](https://doi.org/10.48550/arXiv.2311.05581))</small>  
 
 
-
-
-# Co-authored works
+### Long author list
 * _It Takes Two: nucleosynthesis in core-collapse supernova simulations of binary-star progenitors_  
 G. Jalin, A. Arcones, E. P. O'Connor, **AE**, N. Langer (2026)  
 Submitted to _Monthly Notices of the Royal Astronomical Society_ ([arxiv](https://doi.org/10.48550/arXiv.2610.08617))
@@ -110,3 +108,17 @@ Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/2020
 J.S. Jenkins, M.R. Díaz, N.T. Kurtovic, and 81 others, including **AE** (2020)  
 Published in [_Nature Astronomy_](https://doi.org/10.1038/s41550-020-1142-z) ([arxiv](https://doi.org/10.48550/arXiv.2009.12832))  
 
+
+# Conference proceedings 
+
+* **Binary-induced mass increase and helium enrichment of the envelopes of Type IIP supernova progenitors**  
+  : C. Mannes, N. Langer, **AE** (2026)  
+<small>Submitted to the _Proceedings of IAU Symposium 406: Future landscape of astrophysical transients_ ([arxiv](https://doi.org/10.48550/arXiv.2607.25849))</small>
+
+* **Progenitor models of supernovae interacting with their binary companions**  
+  : **AE** (2026)  
+<small>Submitted to the _Proceedings of IAU Symposium 406: Future landscape of astrophysical transients_ ([arxiv](https://doi.org/10.48550/arXiv.2607.25837))</small> 
+  
+* **Interacting supernovae from wide mass-transferring binaries**  
+ : **AE** (2024)  
+<small>Published in Bulletin de la Société Royale des Sciences de Liège: [_Proceedings of the 41st Liège International Astrophysical Colloquium: The eventful life of massive star multiples_](https://doi.org/10.25518/0037-9565.12312) ([arxiv](https://doi.org/10.48550/arXiv.2410.16742))</small>
