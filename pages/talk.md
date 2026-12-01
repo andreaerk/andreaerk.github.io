@@ -51,19 +51,19 @@ _The demographics of core-collapse supernovae from models of single and binary s
 _Interacting supernovae from wide massive binaries_  
 
 * **From discovery to a population: benchmarking stripped stars and companions**  
-: <small><small> Online participant -- 22-26/07/2024 --  Lorentz Center - Universiteit Leiden, Leiden, Netherlands </small></small>  
-Flash talk -- _Interacting H-free supernovae from binary-stripped stars_  
+: <small><small> _Online participant_ -- 22-26/07/2024 --  Lorentz Center - Universiteit Leiden, Leiden, Netherlands </small></small>  
+_Flash talk_ -- _Interacting H-free supernovae from binary-stripped stars_  
 
 * **LIAC41: The eventful life of massive star multiples**  
-: <small><small> Online participant -- 15-19/07/2024 -- Université de Liège, Lìege, Belgium</small></small>  
+: <small><small> 15-19/07/2024 -- Université de Liège, Lìege, Belgium</small></small>  
 _Interacting supernovae from wide massive binary systems_  
 
 * **Stable Mass Transfer in Binaries: from onset to remnants**  
-: <small><small> Online participant -- 11-13/03/2024 -- Flatiron Institute - Simons Fundation, New York City, USA</small></small>  
+: <small><small> 11-13/03/2024 -- Flatiron Institute - Simons Fundation, New York City, USA</small></small>  
 _Interacting supernovae from massive mass-transferring binaries_   
 ([Recording](https://www.youtube.com/watch?v=K3vBGZznrLc&t=709s))
 
-## Just there
+## Only participant
 
 * **3, 2, 1: Massive Triples, Binaries and Mergers**  
 : <small><small> 17-21/07/2023 -- KU Leuven, Leuven, Belgium</small></small>  
@@ -85,20 +85,23 @@ Flash slides contribution
     
 # Colloquia and Seminars 
 
-DESY AP Seminar   
-: DESY Zeuthen  
- 27 November 2026  
- _From interacting stars, to interacting supernovae_  ([Slides](https://docs.google.com/presentation/d/1fvrmElzsP9ZM2zGm4OwlkmEYD-DxMNPL8O6xSHIiFJc/edit?usp=sharing))  
+* **DESY** - AP Seminar  
+: <small><small> 27/11/2026 - DESY, Zeuthen, Germany</small></small>  
+ _From interacting stars, to interacting supernovae_  
+([Slides](https://docs.google.com/presentation/d/1fvrmElzsP9ZM2zGm4OwlkmEYD-DxMNPL8O6xSHIiFJc/edit?usp=sharing))  
 
-Promotionskolloquium (PhD Defense)  
-:  Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  
- 17 September 2026  
- _The stellar binary progenitors of interacting supernovae_  ([Slides](https://docs.google.com/presentation/d/1V5AWgHeEYylGd5UpLBSxH_YL__6J8IgyQlvMQGG3A4Y/edit?usp=sharing))  
+* **Promotionskolloquium** -  (PhD Defense)  
+: <small><small> 17/09/2026 - Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  </small></small>  
+ _The stellar binary progenitors of interacting supernovae_  
+([Slides](https://docs.google.com/presentation/d/1V5AWgHeEYylGd5UpLBSxH_YL__6J8IgyQlvMQGG3A4Y/edit?usp=sharing))  
 
 
-## Research Stays 
-: DESY Zeuthen  
-  Zeuthen, Germany  
-  23-27 November 2026  
-  Invited by Dr. Sylvia Zhu  
+
+# Research Stays 
+
+* **DESY**  
+: <small><small> 23-27/11/2026 - DESY, Zeuthen, Germany</small></small>  
+Invited by Dr. Sylvia Zhu
+
+    
     
