@@ -27,38 +27,45 @@ order: 1
 
 Here you can find a summary of my work experience, education, and awards.
 
-## Current Position(s)
+# Employment
+### Current
 * **Postdoctoral Researcher**  
-Universiteit Gent (UGent), Ghent, Belgium  
-Since Nov. 2026
+: Universiteit Gent (UGent), Ghent, Belgium  
+  Since Nov. 2026
 
 * **Researcher and Science Communicator**  
-Osservatorio Astronomico di Campo Catino (OACC), Guarcino, Italy   
-Volunteer service  
-Since Dec. 2018
+: Osservatorio Astronomico di Campo Catino (OACC), Guarcino, Italy   
+ Volunteer service  
+ Since Dec. 2018
 
-## Previous positions
+### Past
 * **Research Assistant**  
-Argelander-Institut für Astronomie - Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  
-Oct. 2021 - Oct. 2026  
+: Argelander-Institut für Astronomie - Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  
+  Oct. 2021 - Oct. 2026  
 
-## Education
+# Education
 * **PhD in Astronomy and Astrophysics**  
-Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  
+: Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  
 Oct. 2021 - Sep. 2026  
+Thesis Supervisor: Prof. Dr. Norbert Langer  
+Thesis Title: _The stellar binary progenitors of interacting supernovae_  
 Grade: 0.0 (Summa cum laude)
 
 * **Master's Degree in Astronomy and Astrophysics**  
-Università degli Studi di Roma "La Sapienza", Rome, Italy  
-Oct. 2019 - Sep. 2021  
+: Università degli Studi di Roma "La Sapienza", Rome, Italy  
+Oct. 2019 - Sep. 2021   
+Thesis Supervisor: Prof. Dr. Oscar Straniero  
+Thesis Title: _On the development of a post processing code for the chemical evolution of stars_  
 Grade: 110 cum laude
 
 * **Bachelor's Degree in Physics**  
-Università degli Studi di Roma "La Sapienza", Rome, Italy  
-Sep. 2016 - Oct. 2019  
+: Università degli Studi di Roma "La Sapienza", Rome, Italy  
+Sep. 2016 - Oct. 2019
+Thesis Supervisor: Prof. Dr. Oscar Straniero  
+Thesis Title: _On the chemical evolution of the envelope of an RGB star_  
 Grade: 110 cum laude
 
-## Awards 
+# Awards 
 * **Excellence program in Astronomy and Astrophysics (2021)**   
 awarded by Università degli Studi di Roma "La Sapienza"  
 to the top 10% of students in the Master's course in Astronomy and Astrophysics
