@@ -22,6 +22,8 @@ order: 2
   }
 </style>
 
+<small> (**Background image**: Artist impression of SN2022jli. **Credit**: ESO/L. Calçada) </small>
+
 # My science interests  
 In this page you can find my science and research activities! 
 
