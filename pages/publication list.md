@@ -37,15 +37,15 @@ permalink: /publication_list/
  <small>[_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557572) ([arxiv](https://doi.org/10.48550/arXiv.2510.04872))   </small>
   
 * **Mass-transferring binary stars as progenitors of interacting hydrogen-free supernovae**  
-**AE**, H. Jin, N. Langer, L. Dessart (2025)  
+: **AE**, H. Jin, N. Langer, L. Dessart (2025)  
  <small>[_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202453426) ([arxiv](https://doi.org/10.48550/arXiv.2412.09893)) </small>  
   
 * **Interacting supernovae from wide massive binary systems**  
- **AE**, H. Jin, N. Langer, L. Dessart (2024)  
+: **AE**, H. Jin, N. Langer, L. Dessart (2024)  
 <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202347646) ([arxiv](https://doi.org/10.48550/arXiv.2308.01819))</small>
   
 ## PhD Dissertation 
-* **The stellar binary progenitors of interacting supernovae**
+* **The stellar binary progenitors of interacting supernovae**  
 : Supervisor: Prof. Dr. Norbert Langer    
 Awarded by _Rheinische Friedrich-Wilhelms-Universität Bonn_  on 17.09.2026
 <small>Available on [_Universitäts-und Landesbibliothek Bonn_](https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14571) </small> 
