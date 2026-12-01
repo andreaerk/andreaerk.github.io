@@ -63,26 +63,26 @@ Nothing here... for now!
 
 * **Hidden massive eclipsing binaries in red supergiant systems**  
 <small>**The hierarchical triple system KQ Puppis and other candidates**</small>  
-: D. Jadlovský, L. Molnár, **AE**, et al. (2026)  
+: D. Jadlovský, L. Molnár, <span style="color: #FFFF00">**AE**</span>, et al. (2026)  
  <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557474) ([arxiv](https://doi.org/10.48550/arXiv.2509.25168))</small>
   
 * **A comprehensive grid of massive binary evolution models for the Galaxy: Surface properties of post-mass-transfer stars**  
-: H. Jin, N. Langer, **AE**, S. de Mink (2026)  
+: H. Jin, N. Langer, <span style="color: #FFFF00">**AE**</span>, S. de Mink (2026)  
 <small> Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202558177) ([arxiv](https://doi.org/10.48550/arXiv.2510.19965))</small>
   
 * **A sequence of Type Ib, IIb, II-L, and II-P supernovae from binary-star progenitors with varying initial separations**  
-: L. Dessart, C. P. Gutierrez, <p style="color;#FFFF00;">**AE**</p>, H. Jin, N. Langer (2024)  
+: L. Dessart, C. P. Gutierrez, <span style="color: #FFFF00">**AE**</span>, H. Jin, N. Langer (2024)  
 <small>  Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202349066) ([arxiv](https://doi.org/10.48550/arXiv.2402.12977)) </small>
 
-**Evidence for Evolved Stellar Binary Mergers in Observed B-type Blue Supergiants**  
-A. Menon, **AE**, M. A. Urbaneja, et al. (2024)  
+* **Evidence for Evolved Stellar Binary Mergers in Observed B-type Blue Supergiants**  
+: A. Menon, <span style="color: #FFFF00">**AE**</span>, M. A. Urbaneja, et al. (2024)  
 <small> Published in [_The Astrophysical Journal Letters_](https://doi.org/10.3847/2041-8213/ad2074) ([arxiv](https://doi.org/10.48550/arXiv.2311.05581))</small>  
 
 
 ### Long author list
-* _It Takes Two: nucleosynthesis in core-collapse supernova simulations of binary-star progenitors_  
-G. Jalin, A. Arcones, E. P. O'Connor, **AE**, N. Langer (2026)  
-Submitted to _Monthly Notices of the Royal Astronomical Society_ ([arxiv](https://doi.org/10.48550/arXiv.2610.08617))
+* **It Takes Two: nucleosynthesis in core-collapse supernova simulations of binary-star progenitors**  
+: G. Jalin, A. Arcones, E. P. O'Connor, **AE**, N. Langer (2026)  
+<small> Submitted to _Monthly Notices of the Royal Astronomical Society_ ([arxiv](https://doi.org/10.48550/arXiv.2610.08617))</small>
   
 * _Searching for core-collapse supernovae in binaries with ZTF_  
 S.J. Zhu, J. Nordin, E. de Oña-Wilhelmi, **AE** (2026)  
