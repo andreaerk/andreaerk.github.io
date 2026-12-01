@@ -22,6 +22,8 @@ permalink: /publication_list/
   }
 </style>
 
+<small> (**Background image**: Artist impression of SN2022jli. **Credit**: ESO/L. Calçada) </small>
+
 
 # First-authored peer reviewed articles
 * _Neutron star-companion interaction in core collapse supernovae. Population synthesis based on detailed binary evolution models_  
