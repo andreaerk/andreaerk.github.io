@@ -28,9 +28,14 @@ permalink: /talks/
 
 ## Invited Talks
 
+* _Upcoming_ **40 Years of SN 1987A: Understanding Supernova Diversity**  
+: <small><small>09-16/05/2027 -- Guilin, China </small></small>  
+_TBA_
+
 * **European Astronomical Society Meeting 2026**  
 : <small><small>29/06-03/07/2026 -- SwissTech Convention Center, Lausanne, Switzerland </small></small>  
 _Binary evolution and the diversity of core-collapse supernovae_  ([Slides](https://docs.google.com/presentation/d/18OZvQ7Nhu6HHFKRfNW5pobRzc-3NWOos/edit?usp=sharing&ouid=107498136612027042905&rtpof=true&sd=true))  
+
 
 ## Contributed Talks
 
@@ -87,23 +92,90 @@ Flash slides contribution
     
 # Colloquia and Seminars 
 
+* _Upcoming_: **Stockholm University**  
+: <small><small> 13/01/2027 - Stockholm, Sweden</small></small>  
+Invited by Dr. Avinash Singh
+ _The progenitors of interacting supernovae_  
+
 * **DESY** - AP Seminar  
-: <small><small> 27/11/2026 - DESY, Zeuthen, Germany</small></small>  
+: <small><small> 27/11/2026 - DESY, Zeuthen, Germany</small></small>
+Invited by Dr. Sylvia Zhu
  _From interacting stars, to interacting supernovae_  
 ([Slides](https://docs.google.com/presentation/d/1fvrmElzsP9ZM2zGm4OwlkmEYD-DxMNPL8O6xSHIiFJc/edit?usp=sharing))  
 
-* **Promotionskolloquium** -  (PhD Defense)  
+* **Rheinische Friedrich-Wilhelms-Universität Bonn** - Promotionskolloqiuim (PhD Defense)  
 : <small><small> 17/09/2026 - Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  </small></small>  
  _The stellar binary progenitors of interacting supernovae_  
 ([Slides](https://docs.google.com/presentation/d/1V5AWgHeEYylGd5UpLBSxH_YL__6J8IgyQlvMQGG3A4Y/edit?usp=sharing))  
 
+* **Max Planck Institute für Astrophysik** - Supernova Meeting  
+: <small><small> 25/06/2026 - Online</small></small>
+Invited by Dr. Daniel Kresse  
+_Population models of supernovae showing ongoing binary interaction_  
+
+* **KU Leuven** - Group Meeting  
+: <small><small> 12/06/2025 - Leuven, Belgium</small></small>  
+Invited by Prof. Dr. Eva Laplace  
+_Population predictions of interacting core-collapse supernovae from binary systems_  
+
+* **Heidelberg Institute for Theoretical Studies** - Joint SP Meeting  
+: <small><small> 19/03/2025 - Heidelberg, Germany</small></small>  
+Invited by Prof. Dr. Fabiann Schneider  
+_Population predictions of interacting supernovae from binary mass transfer and their features._  
+
+* **Heidelberg Institute for Theoretical Studies** - Joint SP Meeting  
+: <small><small> 19/03/2025 - Heidelberg, Germany</small></small>  
+Invited by Prof. Dr. Fabiann Schneider  
+_Population predictions of interacting supernovae from binary mass transfer and their features._  
+
+* **PEPPER Meeting**  
+: <small><small> 13/01/2025 - Online meeting</small></small>  
+Invited by Dr. Andrea Chiavassa  
+_Can Red Supergiants in binaries give rise to interacting supernovae?_  
+
+* **Max Planck Institute für Astrophysik** - Supernova Meeting  
+: <small><small> 12/12/2024 - Garching, Germany</small></small>
+Invited by Dr. Géza Csörnyei  
+_The stripped-star progenitors of interacting H-poor supernovae_  
+
+* **European Southern Observatory (ESO)** - Stellar Coffee and Planetary Tea  
+: <small><small> 09/12/2024 - Garching, Germany</small></small>
+Invited by Daniel Jadlovský  
+_The red-supergiant progenitors of interacting supernovae_  
+
+* **Max Planck Institute für Astrophysik** - Stellar Group Meeting  
+: <small><small> 08/11/2024 - Garching, Germany</small></small>
+Invited by Prof. Dr. Selma de Mink  
+_The effects of mass transfer on core-collapse supernovae_  
 
 
 # Research Stays & Visits
 
+* _Upcoming_: **Stockholm University**  
+: <small><small> ~13/01/2027 - Stockholm, Sweden</small></small>  
+Invited by Dr. Avinash Singh
+
 * **DESY**  
-: <small><small> 23-27/11/2026 - DESY, Zeuthen, Germany</small></small>  
+: <small><small> 23-27/11/2026 - Zeuthen, Germany</small></small>  
 Invited by Dr. Sylvia Zhu
+
+* **KU Leuven**  
+: <small><small> 11-13/06/2025 - Leuven, Belgium</small></small>  
+Invited by Prof. Dr. Eva Laplace  
+
+* **Heidelberg Institute for Theoretical Studies (HITS)**  
+: <small><small> 17-21/03/2025 - Heidelberg, Germany</small></small>  
+Invited by Prof. Dr. Fabian Schneider
+
+* **Max Planck Institut für Astrophysik (MPA)**  
+: <small><small> 5/11-14/12/2024 - Garching, Germany</small></small>  
+Invited by Prof. Dr. Selma de Mink
+
+* **Heidelberg Institute for Theoretical Studies (HITS)**  
+: <small><small> 14-16/10/2024 - Heidelberg, Germany</small></small>  
+Group visit, invited by Prof. Dr. Fabian Schneider
+
+  
 
     
     
