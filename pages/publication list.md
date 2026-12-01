@@ -26,8 +26,8 @@ permalink: /publication_list/
 
 
 # First-authored peer reviewed articles
-* _Neutron star-companion interaction in core collapse supernovae. Population synthesis based on detailed binary evolution models_  
-**AE**, N. Langer, A. Gal-Yam, et al. (2026)  
+* <u>_Neutron star-companion interaction in core collapse supernovae. Population synthesis based on detailed binary evolution models_ </u> 
+: **AE**, N. Langer, A. Gal-Yam, et al. (2026)  
  In press in _Astronomy & Astrophysics_ ([arxiv](https://doi.org/10.48550/arXiv.2605.21062))  
   
 * _The demographics of core-collapse supernovae: The role of binary evolution and interaction with the circumstellar medium_  
