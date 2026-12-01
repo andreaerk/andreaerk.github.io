@@ -5,7 +5,6 @@ order: 3
 ---
 
 Theoretical astrophysics is not a pen-and-paper endeavor anymore. Therefore, coding is a necessary language that one needs to know to translate scientific intuition and theory into testable results that observations can corroborate or dismiss.  
-AI - and this is my personal opinion - is a tool but not a substitute. It eases our way to do research, helps us write efficient code, but it cannot replace the intuition that goes behind the research. We aim to **understand**, and that requires several steps in between. Having an AI spit out a result (or a code that does what you want it to do) risks undermining this whole point. 
 
 # Coding expertise
 ### Programming languages
