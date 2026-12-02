@@ -28,9 +28,8 @@ permalink: /talks/
 
 ### Invited Talks
 
-* _Upcoming_  
-: **40 Years of SN 1987A: Understanding Supernova Diversity**  
-<small><small>09-16/05/2027 -- Guilin, China </small></small>  
+* _Upcoming_ : **40 Years of SN 1987A: Understanding Supernova Diversity**  
+: <small><small>09-16/05/2027 -- Guilin, China </small></small>  
 
 * **European Astronomical Society Meeting 2026**  
 : <small><small>29/06-03/07/2026 -- SwissTech Convention Center, Lausanne, Switzerland </small></small>  
@@ -92,14 +91,15 @@ Flash slides contribution
     
 # Colloquia and Seminars 
 
-* _Upcoming_
+## _Upcoming_
 :  **Stockholm University**  
  <small><small> 13/01/2027 - Stockholm, Sweden</small></small>  
 Invited by Dr. Avinash Singh
 
+## Past
 * **DESY** - AP Seminar  
-: <small><small> 27/11/2026 - DESY, Zeuthen, Germany</small></small>
-Invited by Dr. Sylvia Zhu
+: <small><small> 27/11/2026 - DESY, Zeuthen, Germany</small></small>  
+Invited by Dr. Sylvia Zhu  
  _From interacting stars, to interacting supernovae_  
 ([Slides](https://docs.google.com/presentation/d/1fvrmElzsP9ZM2zGm4OwlkmEYD-DxMNPL8O6xSHIiFJc/edit?usp=sharing))  
 
@@ -146,9 +146,8 @@ _The effects of mass transfer on core-collapse supernovae_
 
 # Research Stays & Visits
 
-* _Upcoming_  
-: **Stockholm University**  
- <small><small> ~13/01/2027 - Stockholm, Sweden</small></small>  
+* _Upcoming_ - **Stockholm University**  
+: <small><small> ~13/01/2027 - Stockholm, Sweden</small></small>  
 Invited by Dr. Avinash Singh
 
 * **DESY**  
