@@ -48,11 +48,11 @@ Here you can find a summary of my work experience, education, and awards.
   </div>
 </div>
 
-##Volunteer Service
-* **Researcher and Science Communicator**  
-: Osservatorio Astronomico di Campo Catino (OACC), Guarcino, Italy   
- Volunteer service  
- Since Dec. 2018
+{% raw %}{% include entry.html
+   date="Dec.2018 – Present"
+   content="Volunteer Service - Researcher and Science Communicator"
+   place="Osservatorio Astronomico di Campo Catino (OACC), Guarcino, Italy"
+%}{% endraw %}
 
 ### Past
 * **Research Assistant**  
