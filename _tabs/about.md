@@ -29,6 +29,21 @@ Here you can find a summary of my work experience, education, and awards.
 
 # Employment
 ### Current
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Nov.2026 – Present
+  </div>
+  <div class="cv-main">
+    **Postdoc**
+    Universiteit Gent (UGent)
+    Research on stellar evolution and supernova progenitors.
+  </div>
+  <div class="cv-place">
+    Ghent, Belgium
+  </div>
+</div>
+
 * **Postdoctoral Researcher**  
 : Universiteit Gent (UGent), Ghent, Belgium  
   Since Nov. 2026
