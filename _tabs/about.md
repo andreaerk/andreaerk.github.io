@@ -36,28 +36,35 @@ Here you can find a summary of my work experience, education, and awards.
   </div>
   <div class="cv-main">
     <b>Postdoc</b>
-
-    
-    Universiteit Gent (UGent)
-    
-    
-    Research on stellar evolution and supernova progenitors.
   </div>
   <div class="cv-place">
-    Ghent, Belgium
+    Universiteit Gent (UGent), Ghent, Belgium
   </div>
 </div>
 
-{% raw %}{% include entry.html
-   date="Dec.2018 – Present"
-   content="Volunteer Service - Researcher and Science Communicator"
-   place="Osservatorio Astronomico di Campo Catino (OACC), Guarcino, Italy"
-%}{% endraw %}
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Dec.2018 – Present
+  </div>
+  <div class="cv-main">
+    <b>Volunteer Service</b> - Researcher and Science Communicator
+  </div>
+  <div class="cv-place">
+    Osservatorio Astronomico di Campo Catino (OACC), Guarcino, Italy
+  </div>
+</div>
 
-### Past
-* **Research Assistant**  
-: Argelander-Institut für Astronomie - Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  
-  Oct. 2021 - Oct. 2026  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Oct.2021 – Oct.2026
+  </div>
+  <div class="cv-main">
+    <b>Research Assistant</b>
+  </div>
+  <div class="cv-place">
+    Argelander-Institut für Astronomie - Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany
+  </div>
+</div>
 
 # Education
 * **PhD in Astronomy and Astrophysics**  
