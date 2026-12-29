@@ -84,27 +84,37 @@ Here you can find a summary of my work experience, education, and awards.
   </div>
 </div>
 
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Sep.2019 – Sep.2021
+  </div>
+  <div class="cv-main">
+    <b>Master's Degree in Astronomy and Astrophysics</b><br>
+    Supervisor: Prof. Dr. Oscar Straniero<br>
+    Title: <em>On the development of a post processing code for the chemical evolution of stars</em>
+    Grade: 110/110 cum laude
+  </div>
+  <div class="cv-place">
+    Università degli Studi di Roma "La Sapienza"
+  </div>
+</div>
 
-* **PhD in Astronomy and Astrophysics**  
-: Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  
-Oct. 2021 - Sep. 2026  
-Thesis Supervisor: Prof. Dr. Norbert Langer  
-Thesis Title: _The stellar binary progenitors of interacting supernovae_  
-Grade: 0.0 (Summa cum laude)
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Sep.2016 – Oct.2019
+  </div>
+  <div class="cv-main">
+    <b>Bachelor's Degree in Astronomy and Astrophysics</b><br>
+    Supervisor: Prof. Dr. Oscar Straniero<br>
+    Title: <em>On the chemical evolution of the envelope of an RGB star</em>
+    Grade: 110/110 cum laude
+  </div>
+  <div class="cv-place">
+    Università degli Studi di Roma "La Sapienza"
+  </div>
+</div>
 
-* **Master's Degree in Astronomy and Astrophysics**  
-: Università degli Studi di Roma "La Sapienza", Rome, Italy  
-Oct. 2019 - Sep. 2021   
-Thesis Supervisor: Prof. Dr. Oscar Straniero  
-Thesis Title: _On the development of a post processing code for the chemical evolution of stars_   
-Grade: 110 cum laude
 
-* **Bachelor's Degree in Physics**  
-: Università degli Studi di Roma "La Sapienza", Rome, Italy  
-Sep. 2016 - Oct. 2019  
-Thesis Supervisor: Prof. Dr. Oscar Straniero  
-Thesis Title: _On the chemical evolution of the envelope of an RGB star_   
-Grade: 110 cum laude
 
 # Awards 
 * **Excellence program in Astronomy and Astrophysics (2021)**   
