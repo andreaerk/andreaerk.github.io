@@ -35,10 +35,11 @@ Here you can find a summary of my work experience, education, and awards.
     Nov.2026 – Present
   </div>
   <div class="cv-main">
-    <b>Postdoc</b>
+    <b>Postdoc</b><br>
+    Universiteit Gent (UGent)
   </div>
   <div class="cv-place">
-    Universiteit Gent (UGent), Ghent, Belgium
+    Ghent, Belgium
   </div>
 </div>
 
@@ -47,10 +48,11 @@ Here you can find a summary of my work experience, education, and awards.
     Dec.2018 – Present
   </div>
   <div class="cv-main">
-    <b>Volunteer Service</b> - Researcher and Science Communicator
+    <b>Volunteer Service</b> - Researcher and Science Communicator<br>
+    Osservatorio Astronomico di Campo Catino (OACC)
   </div>
   <div class="cv-place">
-    Osservatorio Astronomico di Campo Catino (OACC), Guarcino, Italy
+    Guarcino, Italy
   </div>
 </div>
 
@@ -59,10 +61,11 @@ Here you can find a summary of my work experience, education, and awards.
     Oct.2021 – Oct.2026
   </div>
   <div class="cv-main">
-    <b>Research Assistant</b>
+    <b>Research Assistant</b><br>
+    Argelander-Institut für Astronomie - Rheinische Friedrich-Wilhelms-Universität Bonn
   </div>
   <div class="cv-place">
-    Argelander-Institut für Astronomie - Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany
+    Bonn, Germany
   </div>
 </div>
 
