@@ -22,13 +22,11 @@ order: 1
   }
 </style>
 
-<small> (**Background image**: Portion of the Hubble eXtreme Deep Field. **Credit**: NASA, ESA, G. Illingworth, D. Magee, and P. Oesch (University of California, Santa Cruz), R. Bouwens (Leiden University), and the HUDF09 Team) </small>  
 
 
 Here you can find a summary of my work experience, education, and awards.
 
 # Employment
-### Current
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
@@ -70,6 +68,23 @@ Here you can find a summary of my work experience, education, and awards.
 </div>
 
 # Education
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Oct.2021 – Sep.2026
+  </div>
+  <div class="cv-main">
+    <b>PhD in Astronomy and Astrophysics</b><br>
+    Supervisor: Prof. Dr. Norbert Langer<br>
+    Title: <em>The stellar binary progenitors of interacting supernovae</em>
+    Grade: 0.0 (Summa cum Laude)
+  </div>
+  <div class="cv-place">
+    Rheinische Friedrich-Wilhelms-Universität Bonn
+  </div>
+</div>
+
+
 * **PhD in Astronomy and Astrophysics**  
 : Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  
 Oct. 2021 - Sep. 2026  
@@ -100,3 +115,7 @@ to the top 10% of students in the Master's course in Astronomy and Astrophysics
 awarded by the Physics Department at Università degli Studi di Roma "La Sapienza"   
 to the 10% of students in the Bachelor's course in Physics.   
 I worked as laboratory assistant (2020) and library assistant (2019, 2021).
+
+
+
+<small> (**Background image**: Portion of the Hubble eXtreme Deep Field. **Credit**: NASA, ESA, G. Illingworth, D. Magee, and P. Oesch (University of California, Santa Cruz), R. Bouwens (Leiden University), and the HUDF09 Team) </small>  
