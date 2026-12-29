@@ -91,7 +91,7 @@ Here you can find a summary of my work experience, education, and awards.
   <div class="cv-main">
     <b>Master's Degree in Astronomy and Astrophysics</b><br>
     Supervisor: Prof. Dr. Oscar Straniero<br>
-    Title: <em>On the development of a post processing code for the chemical evolution of stars</em>
+    Title: <em>On the development of a post processing code for the chemical evolution of stars</em><br>
     Grade: 110/110 cum laude
   </div>
   <div class="cv-place">
@@ -106,7 +106,7 @@ Here you can find a summary of my work experience, education, and awards.
   <div class="cv-main">
     <b>Bachelor's Degree in Astronomy and Astrophysics</b><br>
     Supervisor: Prof. Dr. Oscar Straniero<br>
-    Title: <em>On the chemical evolution of the envelope of an RGB star</em>
+    Title: <em>On the chemical evolution of the envelope of an RGB star</em><br>
     Grade: 110/110 cum laude
   </div>
   <div class="cv-place">
@@ -117,14 +117,12 @@ Here you can find a summary of my work experience, education, and awards.
 
 
 # Awards 
+Scholarships awarded by Università degli Studi di Roma "La Sapienza" every year to the top performing students in the Master’s and/or Bachelor’s
+courses at the Physics Department
 * **Excellence program in Astronomy and Astrophysics (2021)**   
-awarded by Università degli Studi di Roma "La Sapienza"  
-to the top 10% of students in the Master's course in Astronomy and Astrophysics
-
 * **3 Collaboration Scholarships (2019, 2020, 2021)**  
-awarded by the Physics Department at Università degli Studi di Roma "La Sapienza"   
-to the 10% of students in the Bachelor's course in Physics.   
 I worked as laboratory assistant (2020) and library assistant (2019, 2021).
+
 
 
 
