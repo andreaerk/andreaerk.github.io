@@ -35,8 +35,12 @@ Here you can find a summary of my work experience, education, and awards.
     Nov.2026 – Present
   </div>
   <div class="cv-main">
-    **Postdoc**
+    <b>Postdoc</b>
+
+    
     Universiteit Gent (UGent)
+    
+    
     Research on stellar evolution and supernova progenitors.
   </div>
   <div class="cv-place">
@@ -44,10 +48,7 @@ Here you can find a summary of my work experience, education, and awards.
   </div>
 </div>
 
-* **Postdoctoral Researcher**  
-: Universiteit Gent (UGent), Ghent, Belgium  
-  Since Nov. 2026
-
+##Volunteer Service
 * **Researcher and Science Communicator**  
 : Osservatorio Astronomico di Campo Catino (OACC), Guarcino, Italy   
  Volunteer service  
