@@ -37,24 +37,36 @@ permalink: /publication_list/
   <div class="cv-main">
     <b>Neutron star-companion interaction in core collapse supernovae</b><br>
     <b><small> Population synthesis based on detailed binary evolution models </small></b><br>
-    <span style="color: #FFFF00">**AE**</span>, N. Langer, A. Gal-Yam,  A. Schootemeijer, C. Mannes, and 4 others
+    <span style="color: #FFFF00"><b>AE</b></span>, N. Langer, A. Gal-Yam, and 6 others
   </div>
   <div class="cv-place">
     <a href="https://doi.org/10.1051/0004-6361/202661032">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2605.21062"> arxiv </a>)
   </div>
 </div>
 
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Ercolino et al. (2026b)
+  </div>
+  <div class="cv-main">
+    <b>The demographics of core-collapse supernovae</b><br>
+    <b><small> The role of binary evolution and interaction with the circumstellar medium </small></b><br>
+    <span style="color: #FFFF00"><b>AE</b></span>, H. Jin, N. Langer, and 3 others
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.1051/0004-6361/202557572">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2510.04872"> arxiv </a>)
+  </div>
+</div>
 
-
-* **Neutron star-companion interaction in core collapse supernovae** 
-<small>**Population synthesis based on detailed binary evolution models**</small>   
-: <span style="color: #FFFF00">**AE**</span>, N. Langer, A. Gal-Yam, et al. (2026)  
-<small> Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202661032) ([arxiv](https://doi.org/10.48550/arXiv.2605.21062))</small>  
+[//] **Neutron star-companion interaction in core collapse supernovae** 
+[//] <small>**Population synthesis based on detailed binary evolution models**</small>   
+[//] : <span style="color: #FFFF00">**AE**</span>, N. Langer, A. Gal-Yam, et al. (2026)  
+[//] <small> Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202661032) ([arxiv](https://doi.org/10.48550/arXiv.2605.21062))</small>  
   
-* **The demographics of core-collapse supernovae**
-  <small>**The role of binary evolution and interaction with the circumstellar medium**</small>   
-: <span style="color: #FFFF00">**AE**</span>, H. Jin, N. Langer, et al. (2026)  
- <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557572) ([arxiv](https://doi.org/10.48550/arXiv.2510.04872))   </small>
+[//] * **The demographics of core-collapse supernovae**
+[//]   <small>**The role of binary evolution and interaction with the circumstellar medium**</small>   
+[//] : <span style="color: #FFFF00">**AE**</span>, H. Jin, N. Langer, et al. (2026)  
+[//]  <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557572) ([arxiv](https://doi.org/10.48550/arXiv.2510.04872))   </small>
   
 * **Mass-transferring binary stars as progenitors of interacting hydrogen-free supernovae**  
 : <span style="color: #FFFF00">**AE**</span>, H. Jin, N. Langer, L. Dessart (2025)  
