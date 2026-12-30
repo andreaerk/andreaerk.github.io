@@ -286,7 +286,7 @@ Nothing here... for now!
      <span style="color: #FFFF00"><b>AE</b></span>
   </div>
   <div class="cv-place">
-    Submitted to the <em>Proceedings of IAU Symposium 406: Future landscape of astrophysical transients</em> (<a href="https://doi.org/10.48550/arXiv.2607.25837">arxiv</a>)
+    Submitted to the <em>Proceedings of IAU Symposium 406</em> (<a href="https://doi.org/10.48550/arXiv.2607.25837">arxiv</a>)
   </div>
 </div>
 
@@ -300,7 +300,7 @@ Nothing here... for now!
      <span style="color: #FFFF00"><b>AE</b></span>
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.25518/0037-9565.12312">Proceedings of the 41st Liège International Astrophysical Colloquium: The eventful life of massive star multiples</a> (<a href="https://doi.org/10.48550/arXiv.2410.16742">arxiv</a>)
+    <a href="https://doi.org/10.25518/0037-9565.12312">Proceedings of the 41st Liège International Astrophysical Colloquium</a> (<a href="https://doi.org/10.48550/arXiv.2410.16742">arxiv</a>)
   </div>
 </div>
 
