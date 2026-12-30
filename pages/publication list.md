@@ -32,7 +32,7 @@ permalink: /publication_list/
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    Ercolino et al. (2026b)
+    2026
   </div>
   <div class="cv-main">
     <b>Neutron star-companion interaction in core collapse supernovae</b><br>
@@ -46,7 +46,7 @@ permalink: /publication_list/
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    Ercolino et al. (2026a)
+  2026
   </div>
   <div class="cv-main">
     <b>The demographics of core-collapse supernovae</b><br>
@@ -60,7 +60,7 @@ permalink: /publication_list/
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    Ercolino et al. (2025)
+    2025
   </div>
   <div class="cv-main">
     <b>Mass-transferring binary stars as progenitors of interacting hydrogen-free supernovae</b><br>
@@ -74,7 +74,7 @@ permalink: /publication_list/
   
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    Ercolino et al. (2024)
+    2024
   </div>
   <div class="cv-main">
     <b>Interacting supernovae from wide massive binary systems</b><br>
@@ -112,7 +112,7 @@ Nothing here... for now!
   
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    Jadlovský et al. (2026)
+    2026
   </div>
   <div class="cv-main">
     <b>Hidden massive eclipsing binaries in red supergiant systems</b><br>
@@ -126,7 +126,7 @@ Nothing here... for now!
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    Jin et al. (2026)
+    2026
   </div>
   <div class="cv-main">
     <b>A comprehensive grid of massive binary evolution models for the Galaxy: Surface properties of post-mass-transfer stars</b><br>
@@ -140,7 +140,7 @@ Nothing here... for now!
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    Dessart et al. (2024)
+    2024
   </div>
   <div class="cv-main">
     <b>A sequence of Type Ib, IIb, II-L, and II-P supernovae from binary-star progenitors with varying initial separations</b><br>
@@ -153,7 +153,7 @@ Nothing here... for now!
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    Menon et al. (2024)
+    2024
   </div>
   <div class="cv-main">
     <b>Evidence for Evolved Stellar Binary Mergers in Observed B-type Blue Supergiants</b><br>
@@ -167,33 +167,99 @@ Nothing here... for now!
 
 
 ### Long author list
-* **It Takes Two: nucleosynthesis in core-collapse supernova simulations of binary-star progenitors**  
-: G. Jalin, A. Arcones, E. P. O'Connor, <span style="color: #FFFF00">**AE**</span>, N. Langer (2026)  
-<small> Submitted to _Monthly Notices of the Royal Astronomical Society_ ([arxiv](https://doi.org/10.48550/arXiv.2610.08617))</small>
-  
-* **Searching for core-collapse supernovae in binaries with ZTF**  
-: S.J. Zhu, J. Nordin, E. de Oña-Wilhelmi, <span style="color: #FFFF00">**AE**</span> (2026)  
-<small> Submitted to _Astronomy & Astrophysics_ ([arxiv](https://doi.org/10.48550/arXiv.2608.01994)) </small>
 
-* **The drastic impact of Eddington-limit induced mass ejections on massive star populations**  
-: D. Pauli, N. Langer, A. Schootemeijer and 8 others, including <span style="color: #FFFF00">**AE**</span> (2026)  
-  <small> Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557766) ([arxiv](https://doi.org/10.48550/arXiv.2601.08822))  </small>  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    2026
+  </div>
+  <div class="cv-main">
+    <b>Nucleosynthesis in core-collapse supernova simulations of binary-star progenitors</b><br>
+   G. Jalin, A. Arcones, E. P. O'Connor, <span style="color: #FFFF00"><b>AE</b></span>, N. Langer
+  </div>
+  <div class="cv-place">
+    Submitted to <em>Monthly Notices of the Royal Astronomical Society</em> (<a href="https://doi.org/10.48550/arXiv.2610.08617"> arxiv </a>)
+  </div>
+</div>
 
-* **Populations of evolved massive binary stars in the Small Magellanic Cloud: I. Predictions from detailed evolution models**  
-: X.-T. Xu, C. Schürmann, N. Langer and 13 others, including <span style="color: #FFFF00">**AE**</span> (2025)  
-<small> Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202554786) ([arxiv](https://doi.org/10.48550/arXiv.2503.23876))  </small>  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    2026
+  </div>
+  <div class="cv-main">
+    <b>Searching for core-collapse supernovae in binaries with ZTF</b><br>
+    S.J. Zhu, J. Nordin, E. de Oña-Wilhelmi, <span style="color: #FFFF00"><b>AE</b></span>
+  </div>
+  <div class="cv-place">
+    Submitted to <em>Astronomy & Astrophysics</em> (<a href="https://doi.org/10.48550/arXiv.2608.01994"> arxiv </a>)
+  </div>
+</div>
 
-* **TOI-1235 b: A Keystone Super-Earth for Testing Radius Valley Emergence Models around Early M Dwarfs**  
-: R. Cloutier, J.E. Rodriguez, J. Irwin, and 85 others, including <span style="color: #FFFF00">**AE**</span> (2020)  
-<small> Published in [_The Astronomical Journal_](https://doi.org/10.3847/1538-3881/ab9534) ([arxiv](https://doi.org/10.48550/arXiv.2004.06682))  </small>  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    2026
+  </div>
+  <div class="cv-main">
+    <b>The drastic impact of Eddington-limit induced mass ejections on massive star populations</b><br>
+   D. Pauli, N. Langer, A. Schootemeijer and 8 others, including <span style="color: #FFFF00"><b>AE</b></span>
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.1051/0004-6361/202557766">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2601.08822"> arxiv </a>)
+  </div>
+</div>
 
-* **Precise mass and radius of a transiting super-Earth planet orbiting the M dwarf TOI-1235: a planet in the radius gap?**  
-: P. Bluhm, R. Luque, N. Espinoza, and 81 others, including <span style="color: #FFFF00">**AE**</span> (2020)  
-<small> Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202038160) ([arxiv](https://doi.org/10.48550/arXiv.2004.06218))  </small>  
 
-* **An ultrahot Neptune in the Neptune desert**  
-: J.S. Jenkins, M.R. Díaz, N.T. Kurtovic, and 81 others, including <span style="color: #FFFF00">**AE**</span> (2020)  
-<small> Published in [_Nature Astronomy_](https://doi.org/10.1038/s41550-020-1142-z) ([arxiv](https://doi.org/10.48550/arXiv.2009.12832))  </small>  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    2025
+  </div>
+  <div class="cv-main">
+    <b>Populations of evolved massive binary stars in the Small Magellanic Cloud: I. Predictions from detailed evolution models</b><br>
+    X.-T. Xu, C. Schürmann, N. Langer and 13 others, including <span style="color: #FFFF00"><b>AE</b></span>
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.1051/0004-6361/202554786">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2503.23876"> arxiv </a>)
+  </div>
+</div>
+
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    2020
+  </div>
+  <div class="cv-main">
+    <b>TOI-1235 b: A Keystone Super-Earth for Testing Radius Valley Emergence Models around Early M Dwarfs</b><br>
+    R. Cloutier, J.E. Rodriguez, J. Irwin, and 85 others, including <span style="color: #FFFF00"><b>AE</b></span>
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.3847/1538-3881/ab9534">The Astronomical Journal</a> (<a href="https://doi.org/10.48550/arXiv.2004.06682"> arxiv </a>)
+  </div>
+</div>
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    2020
+  </div>
+  <div class="cv-main">
+    <b>Precise mass and radius of a transiting super-Earth planet orbiting the M dwarf TOI-1235: a planet in the radius gap?</b><br>
+    P. Bluhm, R. Luque, N. Espinoza, and 81 others, including <span style="color: #FFFF00"><b>AE</b></span>
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.1051/0004-6361/202038160">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2004.06218"> arxiv </a>)
+  </div>
+</div>
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    2020
+  </div>
+  <div class="cv-main">
+    <b>An ultrahot Neptune in the Neptune desert</b><br>
+     J.S. Jenkins, M.R. Díaz, N.T. Kurtovic, and 81 others, including <span style="color: #FFFF00"><b>AE</b></span>
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.1038/s41550-020-1142-z">Nature Astronomy</a> (<a href="https://doi.org/10.48550/arXiv.2009.12832"> arxiv </a>)
+  </div>
+</div>
 
 
 # Conference proceedings 
