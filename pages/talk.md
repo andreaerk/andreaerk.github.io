@@ -196,13 +196,13 @@ permalink: /talks/
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    Flash slides<br>2023 Mar 27-29
+    Only participant<br>2023 Mar 27-29
   </div>
   <div class="cv-main">
     <b>VLT-FLAMES Tarantula Survey Meeting 2023</b><br>
   </div>
   <div class="cv-place">
-    Max Planck Institut für Astrophysik, Garching bei München, Germany
+    Max Planck Institut für Astrophysik, Garching, Germany
   </div>
 </div>
     
@@ -230,8 +230,8 @@ permalink: /talks/
     2026 Nov 23-27
   </div>
   <div class="cv-main">
-    <b><small> AP Seminar title: <em>From interacting stars, to interacting supernovae</em> [<a href="https://docs.google.com/presentation/d/1fvrmElzsP9ZM2zGm4OwlkmEYD-DxMNPL8O6xSHIiFJc/edit?usp=sharing">Slides</a>]</small></b><br>
-    <small> Invited by Dr. Sylvia Zhu </small>
+    <b>AP Seminar -  Invited by Dr. Sylvia Zhu</b><br>
+    Title: <em>From interacting stars, to interacting supernovae</em></b> [<a href="https://docs.google.com/presentation/d/1fvrmElzsP9ZM2zGm4OwlkmEYD-DxMNPL8O6xSHIiFJc/edit?usp=sharing">Slides</a>]
   </div>
   <div class="cv-place">
     DESY Zeuthen<br>
@@ -242,10 +242,11 @@ permalink: /talks/
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    PhD Colloquium<br>2026 Sep 19
+    Colloquium<br>2026 Sep 19
   </div>
   <div class="cv-main">
-    <b><small> Title: <em>The stellar binary progenitors of interacting supernovae</em> [<a href="https://docs.google.com/presentation/d/1V5AWgHeEYylGd5UpLBSxH_YL__6J8IgyQlvMQGG3A4Y/edit?usp=sharing">Slides</a>]</small></b>
+    <b> PhD Colloquium </b><br>
+    Title: <em>The stellar binary progenitors of interacting supernovae</em> [<a href="https://docs.google.com/presentation/d/1V5AWgHeEYylGd5UpLBSxH_YL__6J8IgyQlvMQGG3A4Y/edit?usp=sharing">Slides</a>]
   </div>
   <div class="cv-place">
     Rheinische Friedrich-Wilhelms-Universität Bonn<br>
@@ -254,15 +255,39 @@ permalink: /talks/
 </div>
 
 
-* **Max Planck Institut für Astrophysik** - Supernova Meeting  
-: <small><small> 25/06/2026 - Online</small></small>  
-Invited by Dr. Daniel Kresse  
-_Population models of supernovae showing ongoing binary interaction_  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Online Seminar<br>2026 Jun 25
+  </div>
+  <div class="cv-main">
+    <b>Supernova Meeting - invited by Dr. Daniel Kresse</b><br>
+    Title: <em>Population models of supernovae showing ongoing binary interaction</em>    
+  </div>
+  <div class="cv-place">
+    Max Planck Institut für Astrophysik<br>
+    Garching, Germany
+  </div>
+</div>
 
-* **KU Leuven** - Group Meeting  
-: <small><small> 12/06/2025 - Leuven, Belgium</small></small>  
-Invited by Prof. Dr. Eva Laplace  
-_Population predictions of interacting core-collapse supernovae from binary systems_  
+
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    2025 Jun 12 - Seminar<br>
+    2025 Jun 11-13 - Visit
+  </div>
+  <div class="cv-main">
+    <b>Group Meeting - invited by Prof. Dr. Eva Laplace</b><br>
+    Title: <em>Population predictions of interacting core-collapse supernovae from binary systems</em>    
+  </div>
+  <div class="cv-place">
+    KU Leuven<br>
+    Leuven, Belgium
+  </div>
+</div>
+
+
+
 
 * **Heidelberg Institute for Theoretical Studies** - Joint SP Meeting  
 : <small><small> 19/03/2025 - Heidelberg, Germany</small></small>  
