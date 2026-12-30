@@ -46,7 +46,7 @@ permalink: /talks/
   <div class="cv-main">
     <b>GECO-LAM: Extragalactic Transient Universe</b><br>
     <b><small> Title: Progenitor models of supernovae interacting  with their binary companions: population models inspired by SN2022jli </small></b><br>
-    [<a href="https://docs.google.com/presentation/d/1fhjz3325iWue8kSDksgsCa03cVaG6eH31as7_qexQHA/edit?usp=sharing">Slides</a>] [<a href ="https://www.youtube.com/watch?v=aevrftB90G4&t=3786s&pp=ygUPYW5kcmVhIGVyY29saW5v0gcJCaMLAYcqIYzv">Recording</a>
+    [<a href="https://docs.google.com/presentation/d/1fhjz3325iWue8kSDksgsCa03cVaG6eH31as7_qexQHA/edit?usp=sharing">Slides</a>] [<a href ="https://www.youtube.com/watch?v=aevrftB90G4&t=3786s&pp=ygUPYW5kcmVhIGVyY29saW5v0gcJCaMLAYcqIYzv">Recording</a>]
   </div>
   <div class="cv-place">
     Aix-Marseille Université, Marseille, France
