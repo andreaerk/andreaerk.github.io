@@ -214,11 +214,11 @@ permalink: /talks/
     <em>Upcoming</em><br>Seminar + Visit<br>2027 Jan 12-15
   </div>
   <div class="cv-main">
-    <b>Stockholm University</b><br>
-    <b><small> Title: TBA </small></b><br>
-    <b><small> Invited by Dr. Avinash Singh </small>
+    <b><small> Title: TBA </small></b> <br>
+    <small> Invited by Dr. Avinash Singh </small>
   </div>
   <div class="cv-place">
+    Stockholm University<br>
     Stockholm, Sweden
   </div>
 </div>
@@ -226,14 +226,15 @@ permalink: /talks/
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    Seminar + Visit<br>2026 Nov 23-27
+    Seminar + Visit<br>
+    2026 Nov 23-27
   </div>
   <div class="cv-main">
-    <b>DESY Zeuthen</b><br>
     <b><small> AP Seminar title: <em>From interacting stars, to interacting supernovae</em> [<a href="https://docs.google.com/presentation/d/1fvrmElzsP9ZM2zGm4OwlkmEYD-DxMNPL8O6xSHIiFJc/edit?usp=sharing">Slides</a>]</small></b><br>
-    <b><small> Invited by Dr. Sylvia Zhu </small>
+    <small> Invited by Dr. Sylvia Zhu </small>
   </div>
   <div class="cv-place">
+    DESY Zeuthen<br>
     Zeuthen, Germany
   </div>
 </div>
@@ -244,10 +245,10 @@ permalink: /talks/
     PhD Colloquium<br>2026 Sep 19
   </div>
   <div class="cv-main">
-    <b>Rheinische Friedrich-Wilhelms-Universität Bonn</b><br>
     <b><small> Title: <em>The stellar binary progenitors of interacting supernovae</em> [<a href="https://docs.google.com/presentation/d/1V5AWgHeEYylGd5UpLBSxH_YL__6J8IgyQlvMQGG3A4Y/edit?usp=sharing">Slides</a>]</small></b>
   </div>
   <div class="cv-place">
+    Rheinische Friedrich-Wilhelms-Universität Bonn<br>
     Bonn, Germany
   </div>
 </div>
