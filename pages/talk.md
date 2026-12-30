@@ -169,34 +169,89 @@ permalink: /talks/
 
 ### Collaboration meetings 
 
-* **BLOeM Meeting 2026**  
-: <small><small>05-07/10/2026 -- Haus der Astronomie, Max-Planck Institut für Astronomie, Heidelberg, Germany </small></small>  
-Flash slides contribution
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Flash slides<br>2026 Oct 5-7
+  </div>
+  <div class="cv-main">
+    <b>BLOeM Meeting 2026</b><br>
+  </div>
+  <div class="cv-place">
+    Haus der Astronomie, Max-Planck Institut für Astronomie, Heidelberg, Germany
+  </div>
+</div>
 
-* **VLT-FLAMES Tarantula Survey Meeting 2024**  
-: <small><small>16-18/09/2024 -- European Space Astronomy Centre (ESAC), Madrid, Spain </small></small>  
-Flash slides contribution
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Flash slides<br>2024 Sep 16-18
+  </div>
+  <div class="cv-main">
+    <b>VLT-FLAMES Tarantula Survey Meeting 2024</b><br>
+  </div>
+  <div class="cv-place">
+    European Space Astronomy Centre (ESAC), Madrid, Spain
+  </div>
+</div>
 
-* **VLT-FLAMES Tarantula Survey Meeting 2023**  
-: <small><small>27-29/03/2023 -- Max Planck Institut für Astrophysik, Garching bei München, Germany </small></small>  
 
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Flash slides<br>2023 Mar 27-29
+  </div>
+  <div class="cv-main">
+    <b>VLT-FLAMES Tarantula Survey Meeting 2023</b><br>
+  </div>
+  <div class="cv-place">
+    Max Planck Institut für Astrophysik, Garching bei München, Germany
+  </div>
+</div>
     
-# Colloquia and Seminars 
+# Colloquia, Seminars, and Visits 
 
-* _Upcoming_:  **Stockholm University**  
-: <small><small> 13/01/2027 - Stockholm, Sweden</small></small>  
-Invited by Dr. Avinash Singh
 
-* **DESY** - AP Seminar  
-: <small><small> 27/11/2026 - DESY, Zeuthen, Germany</small></small>  
-Invited by Dr. Sylvia Zhu  
- _From interacting stars, to interacting supernovae_  
-([Slides](https://docs.google.com/presentation/d/1fvrmElzsP9ZM2zGm4OwlkmEYD-DxMNPL8O6xSHIiFJc/edit?usp=sharing))  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    <em>Upcoming</em><br>Seminar + Visit<br>2027 Jan 12-15
+  </div>
+  <div class="cv-main">
+    <b>Stockholm University</b><br>
+    <b><small> Title: TBA </small></b><br>
+    <b><small> Invited by Dr. Avinash Singh </small>
+  </div>
+  <div class="cv-place">
+    Stockholm, Sweden
+  </div>
+</div>
 
-* **Rheinische Friedrich-Wilhelms-Universität Bonn** - Promotionskolloqiuim (PhD Defense)  
-: <small><small> 17/09/2026 - Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany  </small></small>  
- _The stellar binary progenitors of interacting supernovae_  
-([Slides](https://docs.google.com/presentation/d/1V5AWgHeEYylGd5UpLBSxH_YL__6J8IgyQlvMQGG3A4Y/edit?usp=sharing))  
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Seminar + Visit<br>2026 Nov 23-27
+  </div>
+  <div class="cv-main">
+    <b>DESY Zeuthen</b><br>
+    <b><small> AP Seminar title: <em>From interacting stars, to interacting supernovae</em> [<a href="https://docs.google.com/presentation/d/1fvrmElzsP9ZM2zGm4OwlkmEYD-DxMNPL8O6xSHIiFJc/edit?usp=sharing">Slides</a>]</small></b><br>
+    <b><small> Invited by Dr. Sylvia Zhu </small>
+  </div>
+  <div class="cv-place">
+    Zeuthen, Germany
+  </div>
+</div>
+
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    PhD Colloquium<br>2026 Sep 19
+  </div>
+  <div class="cv-main">
+    <b>Rheinische Friedrich-Wilhelms-Universität Bonn</b><br>
+    <b><small> Title: <em>The stellar binary progenitors of interacting supernovae</em> [<a href="https://docs.google.com/presentation/d/1V5AWgHeEYylGd5UpLBSxH_YL__6J8IgyQlvMQGG3A4Y/edit?usp=sharing">Slides</a>]</small></b>
+  </div>
+  <div class="cv-place">
+    Bonn, Germany
+  </div>
+</div>
+
 
 * **Max Planck Institut für Astrophysik** - Supernova Meeting  
 : <small><small> 25/06/2026 - Online</small></small>  
