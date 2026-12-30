@@ -39,7 +39,7 @@ permalink: /publication_list/
     <b><small> Population synthesis based on detailed binary evolution models </small></b>
   </div>
   <div class="cv-place">
-    <a href="[https://doi.org/10.1051/0004-6361/202661032]">Astronomy & Astrophysics</a> (<a href=[https://doi.org/10.48550/arXiv.2605.21062]"> arxiv </a>)
+    <a href="https://doi.org/10.1051/0004-6361/202661032">Astronomy & Astrophysics</a> (<a href=https://doi.org/10.48550/arXiv.2605.21062"> arxiv </a>)
   </div>
 </div>
 
