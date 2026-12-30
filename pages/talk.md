@@ -24,7 +24,7 @@ permalink: /talks/
 
 <small> (**Background image**: Artist impression of SN2022jli. **Credit**: ESO/L. Calçada) </small>
 
-# Conferences & Talks
+# Conferences
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
@@ -41,11 +41,11 @@ permalink: /talks/
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    <br>Contributed<br>2026 Jul 6-10
+    Contributed<br>2026 Jul 6-10
   </div>
   <div class="cv-main">
     <b>GECO-LAM: Extragalactic Transient Universe</b><br>
-    <small> Title: Progenitor models of supernovae interacting  with their binary companions: population models inspired by SN2022jli </small><br>
+    <small> Title: <em>Progenitor models of supernovae interacting  with their binary companions: population models inspired by SN2022jli</em> </small><br>
     [<a href="https://docs.google.com/presentation/d/1fhjz3325iWue8kSDksgsCa03cVaG6eH31as7_qexQHA/edit?usp=sharing">Slides</a>] [<a href ="https://www.youtube.com/watch?v=aevrftB90G4&t=3786s&pp=ygUPYW5kcmVhIGVyY29saW5v0gcJCaMLAYcqIYzv">Recording</a>]
   </div>
   <div class="cv-place">
@@ -55,11 +55,11 @@ permalink: /talks/
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    <br>Invited<br>2026 Jun 29 - Jul 3
+    Invited<br>2026 Jun 29 - Jul 3
   </div>
   <div class="cv-main">
     <b>European Astronomical Society Meeting 2026</b><br>
-    <small> Title: Binary evolution and the diversity of core-collapse supernovae </small><br>
+    <small> Title: <em>Binary evolution and the diversity of core-collapse supernovae</em> </small><br>
     [<a href="https://docs.google.com/presentation/d/18OZvQ7Nhu6HHFKRfNW5pobRzc-3NWOos/edit?usp=sharing&ouid=107498136612027042905&rtpof=true&sd=true">Slides</a>]
   </div>
   <div class="cv-place">
@@ -67,36 +67,104 @@ permalink: /talks/
   </div>
 </div>
 
-* **IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations"**  
-: <small><small>18-22/05/2026 -- Hotel Kakola/Baltic Sea Cruise, Turku, Finland </small></small>  
-_Progenitor models of supernovae interacting with their binary companions_  
-([Slides](https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing))  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Contributed<br>2026 May 18-22
+  </div>
+  <div class="cv-main">
+    <b>IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations</b><br>
+    <small> Title: <em>Progenitor models of supernovae interacting with their binary companions</em> </small><br>
+    [<a href="https://docs.google.com/presentation/d/1q1Qwl3qtQEb7NpJmIt2Ijwhn1cI_nV5COudVSLDuOUw/edit?usp=sharing">Slides</a>]
+  </div>
+  <div class="cv-place">
+    Hotel Kakola/Baltic Sea Cruise, Turku, Finland
+  </div>
+</div>
 
-* **Stellar Populations and their Explosions: Bridging the Gap**  
-: <small><small>10-14/11/2025 --  Ringberg Castle, Kreuth, Germany </small></small>  
-_The demographics of core-collapse supernovae from models of single and binary stars_  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Contributed<br>2025 Nov 10-14
+  </div>
+  <div class="cv-main">
+    <b>Stellar Populations and their Explosions: Bridging the Gap</b><br>
+    <small> Title: <em>The demographics of core-collapse supernovae from models of single and binary stars</em> </small>
+  </div>
+  <div class="cv-place">
+    Ringberg Castle, Kreuth, Germany
+  </div>
+</div>
 
-* **Annual meeting of the Astronomische Gesellschaft (AG) 2024**  
-: <small><small>09-13/09/2024 --  Universität zu Köln, Cologne, Germany </small></small>  
-_Interacting supernovae from wide massive binaries_  
 
-* **From discovery to a population: benchmarking stripped stars and companions**  
-: <small><small> _Online participant_ -- 22-26/07/2024 --  Lorentz Center - Universiteit Leiden, Leiden, Netherlands </small></small>  
-_Flash talk_ -- _Interacting H-free supernovae from binary-stripped stars_  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Contributed<br>2024 Sep 9-13
+  </div>
+  <div class="cv-main">
+    <b>Annual meeting of the Astronomische Gesellschaft (AG) 2024</b><br>
+    <small> Title: <em>Interacting supernovae from wide massive binaries</em> </small>
+  </div>
+  <div class="cv-place">
+    Universität zu Köln, Cologne, Germany
+  </div>
+</div>
 
-* **LIAC41: The eventful life of massive star multiples**  
-: <small><small> 15-19/07/2024 -- Université de Liège, Lìege, Belgium</small></small>  
-_Interacting supernovae from wide massive binary systems_  
 
-* **Stable Mass Transfer in Binaries: from onset to remnants**  
-: <small><small> 11-13/03/2024 -- Flatiron Institute - Simons Fundation, New York City, USA</small></small>  
-_Interacting supernovae from massive mass-transferring binaries_   
-([Recording](https://www.youtube.com/watch?v=K3vBGZznrLc&t=709s))
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Online participant<br>Flash Talk<br>2024 Jul 22-26
+  </div>
+  <div class="cv-main">
+    <b>From discovery to a population: benchmarking stripped stars and companions</b><br>
+    <small> Title: <em>Interacting H-free supernovae from binary-stripped stars</em> </small>
+  </div>
+  <div class="cv-place">
+    Lorentz Center - Universiteit Leiden, Leiden, Netherlands
+  </div>
+</div>
 
-### Only participant
 
-* **3, 2, 1: Massive Triples, Binaries and Mergers**  
-: <small><small> 17-21/07/2023 -- KU Leuven, Leuven, Belgium</small></small>  
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Contributed<br>2024 Jul 15-19
+  </div>
+  <div class="cv-main">
+    <b>LIAC41: The eventful life of massive star multiples</b><br>
+    <small> Title: <em>Interacting supernovae from wide massive binary systems</em> </small>
+  </div>
+  <div class="cv-place">
+    Université de Liège, Lìege, Belgium
+  </div>
+</div>
+
+
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Contributed<br>2024 Mar 11-13
+  </div>
+  <div class="cv-main">
+    <b>Stable Mass Transfer in Binaries: from onset to remnants</b><br>
+    <small> Title: <em>Interacting supernovae from massive mass-transferring binaries</em> </small><br>
+    [<a href="https://www.youtube.com/watch?v=K3vBGZznrLc&t=709s">Recording</a>]
+  </div>
+  <div class="cv-place">
+    Flatiron Institute - Simons Fundation, New York City, USA
+  </div>
+</div>
+
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Only participant<br>2023 Jul 17-21
+  </div>
+  <div class="cv-main">
+    <b>3, 2, 1: Massive Triples, Binaries and Mergers</b><br>
+  </div>
+  <div class="cv-place">
+    KU Leuven, Leuven, Belgium
+  </div>
+</div>
 
 
 ### Collaboration meetings 
