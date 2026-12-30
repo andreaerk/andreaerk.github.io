@@ -22,7 +22,6 @@ permalink: /publication_list/
   }
 </style>
 
-<small> (**Background image**: Artist impression of SN2022jli. **Credit**: ESO/L. Calçada) </small>
 
 
 # First-authored
@@ -40,7 +39,7 @@ permalink: /publication_list/
     <span style="color: #FFFF00"><b>AE</b></span>, N. Langer, A. Gal-Yam, and 6 others
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.1051/0004-6361/202661032">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2605.21062"> arxiv </a>)
+    <a href="https://doi.org/10.1051/0004-6361/202661032">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2605.21062">arxiv</a>)
   </div>
 </div>
 
@@ -54,7 +53,7 @@ permalink: /publication_list/
     <span style="color: #FFFF00"><b>AE</b></span>, H. Jin, N. Langer, and 3 others
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.1051/0004-6361/202557572">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2510.04872"> arxiv </a>)
+    <a href="https://doi.org/10.1051/0004-6361/202557572">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2510.04872">arxiv</a>)
   </div>
 </div>
 
@@ -67,7 +66,7 @@ permalink: /publication_list/
     <span style="color: #FFFF00"><b>AE</b></span>, H. Jin, N. Langer, L. Dessart
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.1051/0004-6361/202453426">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2412.09893"> arxiv </a>)
+    <a href="https://doi.org/10.1051/0004-6361/202453426">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2412.09893">arxiv</a>)
   </div>
 </div>
   
@@ -81,7 +80,7 @@ permalink: /publication_list/
     <span style="color: #FFFF00"><b>AE</b></span>, H. Jin, N. Langer, L. Dessart
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.1051/0004-6361/202347646">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2308.01819"> arxiv </a>)
+    <a href="https://doi.org/10.1051/0004-6361/202347646">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2308.01819">arxiv</a>)
   </div>
 </div>
 
@@ -120,7 +119,7 @@ Nothing here... for now!
     D. Jadlovský, L. Molnár, <span style="color: #FFFF00"><b>AE</b></span>, and 26 others
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.1051/0004-6361/202557474">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2509.25168"> arxiv </a>)
+    <a href="https://doi.org/10.1051/0004-6361/202557474">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2509.25168">arxiv</a>)
   </div>
 </div>
 
@@ -133,7 +132,7 @@ Nothing here... for now!
     H. Jin, N. Langer, <span style="color: #FFFF00"><b>AE</b></span>, S. de Mink
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.1051/0004-6361/202558177">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2510.19965"> arxiv </a>)
+    <a href="https://doi.org/10.1051/0004-6361/202558177">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2510.19965">arxiv</a>)
   </div>
 </div>
 
@@ -147,7 +146,7 @@ Nothing here... for now!
    L. Dessart, C. P. Gutierrez, <span style="color: #FFFF00"><b>AE</b></span>, H. Jin, N. Langer
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.1051/0004-6361/202349066">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2402.12977"> arxiv </a>)
+    <a href="https://doi.org/10.1051/0004-6361/202349066">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2402.12977">arxiv</a>)
   </div>
 </div>
 
@@ -160,7 +159,7 @@ Nothing here... for now!
    A. Menon, <span style="color: #FFFF00"><b>AE</b></span>, M. A. Urbaneja, and 8 others
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.3847/2041-8213/ad2074">The Astrophysical Journal Letters</a> (<a href="https://doi.org/10.48550/arXiv.2311.05581"> arxiv </a>)
+    <a href="https://doi.org/10.3847/2041-8213/ad2074">The Astrophysical Journal Letters</a> (<a href="https://doi.org/10.48550/arXiv.2311.05581">arxiv</a>)
   </div>
 </div>
 
@@ -177,7 +176,7 @@ Nothing here... for now!
    G. Jalin, A. Arcones, E. P. O'Connor, <span style="color: #FFFF00"><b>AE</b></span>, N. Langer
   </div>
   <div class="cv-place">
-    Submitted to <em>Monthly Notices of the Royal Astronomical Society</em> (<a href="https://doi.org/10.48550/arXiv.2610.08617"> arxiv </a>)
+    Submitted to <em>Monthly Notices of the Royal Astronomical Society</em> (<a href="https://doi.org/10.48550/arXiv.2610.08617">arxiv</a>)
   </div>
 </div>
 
@@ -190,7 +189,7 @@ Nothing here... for now!
     S.J. Zhu, J. Nordin, E. de Oña-Wilhelmi, <span style="color: #FFFF00"><b>AE</b></span>
   </div>
   <div class="cv-place">
-    Submitted to <em>Astronomy & Astrophysics</em> (<a href="https://doi.org/10.48550/arXiv.2608.01994"> arxiv </a>)
+    Submitted to <em>Astronomy & Astrophysics</em> (<a href="https://doi.org/10.48550/arXiv.2608.01994">arxiv</a>)
   </div>
 </div>
 
@@ -203,7 +202,7 @@ Nothing here... for now!
    D. Pauli, N. Langer, A. Schootemeijer and 8 others, including <span style="color: #FFFF00"><b>AE</b></span>
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.1051/0004-6361/202557766">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2601.08822"> arxiv </a>)
+    <a href="https://doi.org/10.1051/0004-6361/202557766">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2601.08822">arxiv</a>)
   </div>
 </div>
 
@@ -217,7 +216,7 @@ Nothing here... for now!
     X.-T. Xu, C. Schürmann, N. Langer and 13 others, including <span style="color: #FFFF00"><b>AE</b></span>
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.1051/0004-6361/202554786">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2503.23876"> arxiv </a>)
+    <a href="https://doi.org/10.1051/0004-6361/202554786">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2503.23876">arxiv</a>)
   </div>
 </div>
 
@@ -231,7 +230,7 @@ Nothing here... for now!
     R. Cloutier, J.E. Rodriguez, J. Irwin, and 85 others, including <span style="color: #FFFF00"><b>AE</b></span>
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.3847/1538-3881/ab9534">The Astronomical Journal</a> (<a href="https://doi.org/10.48550/arXiv.2004.06682"> arxiv </a>)
+    <a href="https://doi.org/10.3847/1538-3881/ab9534">The Astronomical Journal</a> (<a href="https://doi.org/10.48550/arXiv.2004.06682">arxiv</a>)
   </div>
 </div>
 
@@ -244,7 +243,7 @@ Nothing here... for now!
     P. Bluhm, R. Luque, N. Espinoza, and 81 others, including <span style="color: #FFFF00"><b>AE</b></span>
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.1051/0004-6361/202038160">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2004.06218"> arxiv </a>)
+    <a href="https://doi.org/10.1051/0004-6361/202038160">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2004.06218">arxiv</a>)
   </div>
 </div>
 
@@ -257,21 +256,54 @@ Nothing here... for now!
      J.S. Jenkins, M.R. Díaz, N.T. Kurtovic, and 81 others, including <span style="color: #FFFF00"><b>AE</b></span>
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.1038/s41550-020-1142-z">Nature Astronomy</a> (<a href="https://doi.org/10.48550/arXiv.2009.12832"> arxiv </a>)
+    <a href="https://doi.org/10.1038/s41550-020-1142-z">Nature Astronomy</a> (<a href="https://doi.org/10.48550/arXiv.2009.12832">arxiv</a>)
   </div>
 </div>
 
 
 # Conference proceedings 
 
-* **Binary-induced mass increase and helium enrichment of the envelopes of Type IIP supernova progenitors**  
-  : C. Mannes, N. Langer, <span style="color: #FFFF00">**AE**</span> (2026)  
-<small>Submitted to the _Proceedings of IAU Symposium 406: Future landscape of astrophysical transients_ ([arxiv](https://doi.org/10.48550/arXiv.2607.25849))</small>
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    2026
+  </div>
+  <div class="cv-main">
+    <b>Binary-induced mass increase and helium enrichment of the envelopes of Type IIP supernova progenitors</b><br>
+     C. Mannes, N. Langer, <span style="color: #FFFF00"><b>AE</b></span>
+  </div>
+  <div class="cv-place">
+    Submitted to the <em>Proceedings of IAU Symposium 406: Future landscape of astrophysical transients</em> (<a href="https://doi.org/10.48550/arXiv.2607.25849">arxiv</a>)
+  </div>
+</div>
 
-* **Progenitor models of supernovae interacting with their binary companions**  
-: <span style="color: #FFFF00">**AE**</span> (2026)  
-<small>Submitted to the _Proceedings of IAU Symposium 406: Future landscape of astrophysical transients_ ([arxiv](https://doi.org/10.48550/arXiv.2607.25837))</small> 
-  
-* **Interacting supernovae from wide mass-transferring binaries**  
- : <span style="color: #FFFF00">**AE**</span> (2024)  
-<small>Published in Bulletin de la Société Royale des Sciences de Liège: [_Proceedings of the 41st Liège International Astrophysical Colloquium: The eventful life of massive star multiples_](https://doi.org/10.25518/0037-9565.12312) ([arxiv](https://doi.org/10.48550/arXiv.2410.16742))</small>
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    2026
+  </div>
+  <div class="cv-main">
+    <b>Progenitor models of supernovae interacting with their binary companions</b><br>
+     <span style="color: #FFFF00"><b>AE</b></span>
+  </div>
+  <div class="cv-place">
+    Submitted to the <em>Proceedings of IAU Symposium 406: Future landscape of astrophysical transients</em> (<a href="https://doi.org/10.48550/arXiv.2607.25837">arxiv</a>)
+  </div>
+</div>
+
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    2024
+  </div>
+  <div class="cv-main">
+    <b>Interacting supernovae from wide mass-transferring binaries</b><br>
+     <span style="color: #FFFF00"><b>AE</b></span>
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.25518/0037-9565.12312">Proceedings of the 41st Liège International Astrophysical Colloquium: The eventful life of massive star multiples</a> (<a href="https://doi.org/10.48550/arXiv.2410.16742">arxiv</a>)
+  </div>
+</div>
+
+<small> (**Background image**: Artist impression of SN2022jli. **Credit**: ESO/L. Calçada) </small>
+
+
