@@ -109,22 +109,61 @@ Nothing here... for now!
 
 ### Major contribution
 
-* **Hidden massive eclipsing binaries in red supergiant systems**  
-<small>**The hierarchical triple system KQ Puppis and other candidates**</small>  
-: D. Jadlovský, L. Molnár, <span style="color: #FFFF00">**AE**</span>, et al. (2026)  
- <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557474) ([arxiv](https://doi.org/10.48550/arXiv.2509.25168))</small>
   
-* **A comprehensive grid of massive binary evolution models for the Galaxy: Surface properties of post-mass-transfer stars**  
-: H. Jin, N. Langer, <span style="color: #FFFF00">**AE**</span>, S. de Mink (2026)  
-<small> Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202558177) ([arxiv](https://doi.org/10.48550/arXiv.2510.19965))</small>
-  
-* **A sequence of Type Ib, IIb, II-L, and II-P supernovae from binary-star progenitors with varying initial separations**  
-: L. Dessart, C. P. Gutierrez, <span style="color: #FFFF00">**AE**</span>, H. Jin, N. Langer (2024)  
-<small>  Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202349066) ([arxiv](https://doi.org/10.48550/arXiv.2402.12977)) </small>
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Jadlovský et al. (2026)
+  </div>
+  <div class="cv-main">
+    <b>Hidden massive eclipsing binaries in red supergiant systems</b><br>
+    <b><small> The hierarchical triple system KQ Puppis and other candidates </small></b><br>
+    D. Jadlovský, L. Molnár, <span style="color: #FFFF00"><b>AE</b></span>, and 26 others
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.1051/0004-6361/202557474">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2509.25168"> arxiv </a>)
+  </div>
+</div>
 
-* **Evidence for Evolved Stellar Binary Mergers in Observed B-type Blue Supergiants**  
-: A. Menon, <span style="color: #FFFF00">**AE**</span>, M. A. Urbaneja, et al. (2024)  
-<small> Published in [_The Astrophysical Journal Letters_](https://doi.org/10.3847/2041-8213/ad2074) ([arxiv](https://doi.org/10.48550/arXiv.2311.05581))</small>  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Jin et al. (2026)
+  </div>
+  <div class="cv-main">
+    <b>A comprehensive grid of massive binary evolution models for the Galaxy: Surface properties of post-mass-transfer stars</b><br>
+    H. Jin, N. Langer, <span style="color: #FFFF00"><b>AE</b></span>, S. de Mink
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.1051/0004-6361/202558177">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2510.19965"> arxiv </a>)
+  </div>
+</div>
+
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Dessart et al. (2024)
+  </div>
+  <div class="cv-main">
+    <b>A sequence of Type Ib, IIb, II-L, and II-P supernovae from binary-star progenitors with varying initial separations</b><br>
+   L. Dessart, C. P. Gutierrez, <span style="color: #FFFF00"><b>AE</b></span>, H. Jin, N. Langer
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.1051/0004-6361/202349066">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2402.12977"> arxiv </a>)
+  </div>
+</div>
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Menon et al. (2024)
+  </div>
+  <div class="cv-main">
+    <b>Evidence for Evolved Stellar Binary Mergers in Observed B-type Blue Supergiants</b><br>
+   A. Menon, <span style="color: #FFFF00"><b>AE</b></span>, M. A. Urbaneja, and 8 others
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.3847/2041-8213/ad2074">The Astrophysical Journal Letters</a> (<a href="https://doi.org/10.48550/arXiv.2311.05581"> arxiv </a>)
+  </div>
+</div>
+
 
 
 ### Long author list
