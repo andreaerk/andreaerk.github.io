@@ -24,7 +24,7 @@ permalink: /talks/
 
 <small> (**Background image**: Artist impression of SN2022jli. **Credit**: ESO/L. Calçada) </small>
 
-# Conferences 
+# Conferences & Talks
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
@@ -39,20 +39,23 @@ permalink: /talks/
   </div>
 </div>
 
-* _Upcoming_ : **40 Years of SN 1987A: Understanding Supernova Diversity**  
-: <small><small>09-16/05/2027 -- Guilin, China </small></small>  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    <em>Upcoming</em><br>Contributed<br>2026 Jul 6-10
+  </div>
+  <div class="cv-main">
+    <b>GECO-LAM: Extragalactic Transient Universe</b><br>
+    <b><small> Title: Progenitor models of supernovae interacting  with their binary companions: population models inspired by SN2022jli </small></b><br>
+    [<a href="https://docs.google.com/presentation/d/1fhjz3325iWue8kSDksgsCa03cVaG6eH31as7_qexQHA/edit?usp=sharing">Slides</a>] [<a href ="https://www.youtube.com/watch?v=aevrftB90G4&t=3786s&pp=ygUPYW5kcmVhIGVyY29saW5v0gcJCaMLAYcqIYzv">Recording</a>
+  </div>
+  <div class="cv-place">
+    Aix-Marseille Université, Marseille, France
+  </div>
+</div>
 
 * **European Astronomical Society Meeting 2026**  
 : <small><small>29/06-03/07/2026 -- SwissTech Convention Center, Lausanne, Switzerland </small></small>  
 _Binary evolution and the diversity of core-collapse supernovae_  ([Slides](https://docs.google.com/presentation/d/18OZvQ7Nhu6HHFKRfNW5pobRzc-3NWOos/edit?usp=sharing&ouid=107498136612027042905&rtpof=true&sd=true))  
-
-
-### Contributed Talks
-
-* **GECO-LAM: Extragalactic Transient Universe**  
-: <small><small>06-10/07/2026 -- Aix-Marseille Université, Marseille, France </small></small>  
-_Progenitor models of supernovae interacting  with their binary companions: population models inspired by SN2022jli_  
-([Slides](https://docs.google.com/presentation/d/1fhjz3325iWue8kSDksgsCa03cVaG6eH31as7_qexQHA/edit?usp=sharing))  ([Recording](https://www.youtube.com/watch?v=aevrftB90G4&t=3786s&pp=ygUPYW5kcmVhIGVyY29saW5v0gcJCaMLAYcqIYzv))
 
 * **IAU Symposium 406: "Future landscape of astrophysical transients: novel approaches in theory and observations"**  
 : <small><small>18-22/05/2026 -- Hotel Kakola/Baltic Sea Cruise, Turku, Finland </small></small>  
