@@ -37,10 +37,9 @@ permalink: /publication_list/
   <div class="cv-main">
     <b>Neutron star-companion interaction in core collapse supernovae</b><br>
     <b><small> Population synthesis based on detailed binary evolution models </small></b>
-    Universiteit Gent (UGent)
   </div>
   <div class="cv-place">
-    [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202661032) ([arxiv](https://doi.org/10.48550/arXiv.2605.21062))
+    <a href="[https://doi.org/10.1051/0004-6361/202661032]">Astronomy & Astrophysics</a> (<a href=[https://doi.org/10.48550/arXiv.2605.21062]"> arxiv </a>)
   </div>
 </div>
 
