@@ -36,10 +36,11 @@ permalink: /publication_list/
   </div>
   <div class="cv-main">
     <b>Neutron star-companion interaction in core collapse supernovae</b><br>
-    <b><small> Population synthesis based on detailed binary evolution models </small></b>
+    <b><small> Population synthesis based on detailed binary evolution models </small></b><br>
+    <span style="color: #FFFF00">**AE**</span>, N. Langer, A. Gal-Yam,  A. Schootemeijer, C. Mannes, and 4 others
   </div>
   <div class="cv-place">
-    <a href="https://doi.org/10.1051/0004-6361/202661032">Astronomy & Astrophysics</a> (<a href=https://doi.org/10.48550/arXiv.2605.21062"> arxiv </a>)
+    <a href="https://doi.org/10.1051/0004-6361/202661032">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2605.21062"> arxiv </a>)
   </div>
 </div>
 
