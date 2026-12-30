@@ -273,8 +273,8 @@ permalink: /talks/
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    2025 Jun 12 - Seminar<br>
-    2025 Jun 11-13 - Visit
+    Seminar + Visit<br>
+    2025 Jun 11-13
   </div>
   <div class="cv-main">
     <b>Group Meeting - invited by Prof. Dr. Eva Laplace</b><br>
@@ -288,16 +288,33 @@ permalink: /talks/
 
 
 
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Seminar + Visit<br>
+    2025 Mar 17-21
+  </div>
+  <div class="cv-main">
+    <b>Joint SP Meeting - invited by Prof. Dr. Fabiann Schneider</b><br>
+    Title: <em>Population predictions of interacting supernovae from binary mass transfer and their features</em>    
+  </div>
+  <div class="cv-place">
+    Heidelberg Institute for Theoretical Studies<br>
+    Heidelberg, Germany
+  </div>
+</div>
 
-* **Heidelberg Institute for Theoretical Studies** - Joint SP Meeting  
-: <small><small> 19/03/2025 - Heidelberg, Germany</small></small>  
-Invited by Prof. Dr. Fabiann Schneider  
-_Population predictions of interacting supernovae from binary mass transfer and their features_  
 
-* **PEPPER Meeting**  
-: <small><small> 13/01/2025 - Online meeting</small></small>  
-Invited by Dr. Andrea Chiavassa  
-_Can Red Supergiants in binaries give rise to interacting supernovae?_  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Online Seminar<br>
+    2025 Jan 13
+  </div>
+  <div class="cv-main">
+    <b>PEPPER Meeting - invited by Dr. Andrea Chiavassa</b><br>
+    Title: <em>Can Red Supergiants in binaries give rise to interacting supernovae?</em>    
+  </div>
+</div>
+
 
 * **Max Planck Institut für Astrophysik** - Supernova Meeting  
 : <small><small> 12/12/2024 - Garching, Germany</small></small>  
@@ -316,22 +333,6 @@ _The effects of mass transfer on core-collapse supernovae_
 
 
 # Research Stays & Visits
-
-* _Upcoming_ - **Stockholm University**  
-: <small><small> ~13/01/2027 - Stockholm, Sweden</small></small>  
-Invited by Dr. Avinash Singh
-
-* **DESY**  
-: <small><small> 23-27/11/2026 - Zeuthen, Germany</small></small>  
-Invited by Dr. Sylvia Zhu
-
-* **KU Leuven**  
-: <small><small> 11-13/06/2025 - Leuven, Belgium</small></small>  
-Invited by Prof. Dr. Eva Laplace  
-
-* **Heidelberg Institute for Theoretical Studies (HITS)**  
-: <small><small> 17-21/03/2025 - Heidelberg, Germany</small></small>  
-Invited by Prof. Dr. Fabian Schneider
 
 * **Max Planck Institut für Astrophysik (MPA)**  
 : <small><small> 5/11-14/12/2024 - Garching, Germany</small></small>  
