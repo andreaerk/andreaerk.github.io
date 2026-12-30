@@ -25,7 +25,7 @@ permalink: /publication_list/
 <small> (**Background image**: Artist impression of SN2022jli. **Credit**: ESO/L. Calçada) </small>
 
 
-# First-authored articles & works
+# First-authored
 
 ### Peer-reviewed articles
 
@@ -46,7 +46,7 @@ permalink: /publication_list/
 
 <div class="cv-entry" markdown="1">
   <div class="cv-date">
-    Ercolino et al. (2026b)
+    Ercolino et al. (2026a)
   </div>
   <div class="cv-main">
     <b>The demographics of core-collapse supernovae</b><br>
@@ -58,30 +58,48 @@ permalink: /publication_list/
   </div>
 </div>
 
-[//] **Neutron star-companion interaction in core collapse supernovae** 
-[//] <small>**Population synthesis based on detailed binary evolution models**</small>   
-[//] : <span style="color: #FFFF00">**AE**</span>, N. Langer, A. Gal-Yam, et al. (2026)  
-[//] <small> Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202661032) ([arxiv](https://doi.org/10.48550/arXiv.2605.21062))</small>  
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Ercolino et al. (2025)
+  </div>
+  <div class="cv-main">
+    <b>Mass-transferring binary stars as progenitors of interacting hydrogen-free supernovae</b><br>
+    <span style="color: #FFFF00"><b>AE</b></span>, H. Jin, N. Langer, L. Dessart
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.1051/0004-6361/202453426">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2412.09893"> arxiv </a>)
+  </div>
+</div>
   
-[//] * **The demographics of core-collapse supernovae**
-[//]   <small>**The role of binary evolution and interaction with the circumstellar medium**</small>   
-[//] : <span style="color: #FFFF00">**AE**</span>, H. Jin, N. Langer, et al. (2026)  
-[//]  <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202557572) ([arxiv](https://doi.org/10.48550/arXiv.2510.04872))   </small>
   
-* **Mass-transferring binary stars as progenitors of interacting hydrogen-free supernovae**  
-: <span style="color: #FFFF00">**AE**</span>, H. Jin, N. Langer, L. Dessart (2025)  
- <small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202453426) ([arxiv](https://doi.org/10.48550/arXiv.2412.09893)) </small>  
-  
-* **Interacting supernovae from wide massive binary systems**  
-: <span style="color: #FFFF00">**AE**</span>, H. Jin, N. Langer, L. Dessart (2024)  
-<small>Published in [_Astronomy & Astrophysics_](https://doi.org/10.1051/0004-6361/202347646) ([arxiv](https://doi.org/10.48550/arXiv.2308.01819))</small>
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    Ercolino et al. (2024)
+  </div>
+  <div class="cv-main">
+    <b>Interacting supernovae from wide massive binary systems</b><br>
+    <span style="color: #FFFF00"><b>AE</b></span>, H. Jin, N. Langer, L. Dessart
+  </div>
+  <div class="cv-place">
+    <a href="https://doi.org/10.1051/0004-6361/202347646">Astronomy & Astrophysics</a> (<a href="https://doi.org/10.48550/arXiv.2308.01819"> arxiv </a>)
+  </div>
+</div>
+
 
 ### PhD Dissertation 
-* **The stellar binary progenitors of interacting supernovae**   
-: Supervisor: Prof. Dr. Norbert Langer    
-Awarded by _Rheinische Friedrich-Wilhelms-Universität Bonn_  
-on 17.09.2026  
-<small>Published in [_Universitäts-und Landesbibliothek Bonn_](https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14571) </small> 
+
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    17.09.2026
+  </div>
+  <div class="cv-main">
+    <b>The stellar binary progenitors of interacting supernovae</b><br>
+    Supervisor: Prof. Dr. Norbert Langer
+  </div>
+  <div class="cv-place">
+    <a href="https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14571">Universitäts-und Landesbibliothek Bonn</a>
+  </div>
+</div>
 
 ### Submitted/non-peer-reviewed articles
 Nothing here... for now!
