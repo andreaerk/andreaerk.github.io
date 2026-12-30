@@ -26,7 +26,18 @@ permalink: /talks/
 
 # Conferences 
 
-### Invited Talks
+<div class="cv-entry" markdown="1">
+  <div class="cv-date">
+    <em>Upcoming</em><br>Invited<br>2027 May 9-16
+  </div>
+  <div class="cv-main">
+    <b>40 Years of SN 1987A: Understanding Supernova Diversity</b><br>
+    <b><small> Title: TBA </small></b><br>
+  </div>
+  <div class="cv-place">
+    Guilin, China
+  </div>
+</div>
 
 * _Upcoming_ : **40 Years of SN 1987A: Understanding Supernova Diversity**  
 : <small><small>09-16/05/2027 -- Guilin, China </small></small>  
